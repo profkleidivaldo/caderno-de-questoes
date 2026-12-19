@@ -11,6 +11,20 @@ Banco de questões para concursos em JSON + quiz com diagnóstico de facilidades
 Atenção: se o repositório for público, as questões do `banco.json` ficam públicas. Pages em repositório privado exige plano pago do GitHub.
 O histórico de respostas e as provas adicionadas pela interface ficam salvos no navegador de quem usa, não no repositório.
 
+## Leitura com IA (Groq, plano gratuito)
+
+Quando a leitura automática não identifica bem as questões e alternativas, use a IA:
+
+- **Na interface:** aba Adicionar > "Leitura com IA". Cole a chave gratuita de console.groq.com/keys (ela fica só no seu navegador), escolha o modelo e clique em "Ler com IA". Você revisa tudo antes de salvar.
+- **Na linha de comando:** defina `GROQ_API_KEY` e rode `python ingest.py add-all provas/ --ia auto` (usa IA só nas provas em que a leitura automática vai mal) ou `--ia sempre`.
+- **No GitHub Actions:** crie o segredo `GROQ_API_KEY` no repositório e o workflow passa a usar `--ia auto`.
+
+Como funciona: o texto da prova é cortado em trechos de cerca de 5 mil caracteres, começando em início de questão; cada trecho vai à IA, que devolve JSON com questões, alternativas, textos de apoio e área. As chamadas são espaçadas (30 s por padrão) e o erro 429 espera e tenta de novo. Se o limite diário acabar, o que já foi lido vai para a revisão. O gabarito só passa pela IA se a leitura normal achar menos da metade das respostas.
+
+O plano gratuito é pequeno e muda com o tempo (tokens por minuto, chamadas por dia, tokens por dia, por modelo): confira em console.groq.com/docs/rate-limits e ajuste "segundos entre chamadas". Uma prova de 40 questões usa cerca de 8 a 10 chamadas.
+
+Observações: dentro da pré-visualização do Claude o navegador bloqueia conexões externas, então a leitura com IA só funciona na versão hospedada (GitHub Pages), abrindo o `index.html` localmente ou pelo `ingest.py`. O texto da prova é enviado à Groq. A IA pode errar ou inventar: por isso existe a tela de revisão.
+
 ## Duas formas de adicionar provas
 
 - **Pela interface (aba Adicionar):** escolha o PDF da prova e o do gabarito (ou cole o texto), revise as questões e salve. Também dá para digitar uma questão. Tudo é lido no navegador. Para levar ao repositório: Banco > Exportar banco, salve como `exportado.json` e rode `python ingest.py importar-banco exportado.json`.

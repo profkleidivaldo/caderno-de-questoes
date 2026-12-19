@@ -194,6 +194,59 @@
   function campoTexto(id, rot, chave, extra) {
     return el('label', { class: 'campo', for: id }, rot, el('input', Object.assign({ type: 'text', id, value: F[chave], oninput: (e) => { F[chave] = e.target.value; } }, extra || {})));
   }
+  // ---------------------------------------------------------- leitura com IA (Groq)
+  const AJ_CHAVE = 'qc_ia_v1';
+  function lerAjustes() {
+    const base = { chave: '', lembrar: false, modelo: 'openai/gpt-oss-20b', intervalo: 30 };
+    try { return Object.assign(base, JSON.parse(localStorage.getItem(AJ_CHAVE) || '{}')); } catch (e) { return base; }
+  }
+  function salvarAjustes(a) {
+    try { localStorage.setItem(AJ_CHAVE, JSON.stringify({ chave: a.lembrar ? a.chave : '', lembrar: a.lembrar, modelo: a.modelo, intervalo: a.intervalo })); } catch (e) { /* sem armazenamento */ }
+  }
+  function montaIA(slot, status, btnHeuristica) {
+    const aj = lerAjustes(), IA = window.QCIA;
+    const chave = el('input', { type: 'password', id: 'groq-key', autocomplete: 'off', placeholder: 'gsk_…', value: aj.chave });
+    const lembrar = el('input', { type: 'checkbox', id: 'groq-lembrar', checked: aj.lembrar });
+    const modelo = el('select', { id: 'groq-modelo' }, IA.MODELOS.map(([v, t]) => el('option', { value: v, selected: aj.modelo === v }, t)));
+    const intervalo = el('input', { type: 'number', id: 'groq-intervalo', min: 0, max: 120, value: aj.intervalo });
+    const btnIA = el('button', { class: 'btn', type: 'button', id: 'btn-ia' }, 'Ler com IA');
+    const btnCancel = el('button', { class: 'btn', type: 'button', id: 'btn-cancelar', hidden: true }, 'Cancelar');
+    const prog = el('progress', { id: 'prog-ia', max: 1, value: 0, hidden: true, 'aria-label': 'Progresso da leitura com IA' });
+    btnIA.addEventListener('click', async () => {
+      const k = chave.value.trim();
+      if (!k) { QC.aviso('Cole sua chave gratuita da Groq no campo "Chave da Groq".'); return; }
+      if (!F.prova && !$('#txt-prova').value.trim()) { QC.aviso('Escolha o PDF da prova ou cole o texto dela.'); return; }
+      salvarAjustes({ chave: k, lembrar: lembrar.checked, modelo: modelo.value, intervalo: +intervalo.value || 0 });
+      const ac = new AbortController(); btnCancel.onclick = () => ac.abort();
+      btnIA.disabled = btnHeuristica.disabled = true; btnCancel.hidden = false; prog.hidden = false; prog.value = 0;
+      status.className = 'status'; status.textContent = 'Lendo o PDF…';
+      try {
+        const tp = F.prova ? await pdfParaTexto(F.prova, 200) : $('#txt-prova').value;
+        const tg = F.gab ? await pdfParaTexto(F.gab, 15) : $('#txt-gab').value;
+        const est = IA.estimar(tp, +intervalo.value || 0);
+        status.textContent = est.trechos + (est.trechos === 1 ? ' trecho' : ' trechos') + ' para a IA, cerca de ' + Math.max(1, Math.ceil(est.segundos / 60)) + ' min.';
+        const r = await IA.extrairComIA({ textoProva: tp, textoGab: tg, chave: k, modelo: modelo.value, base: window.QC_GROQ_BASE, intervalo: +intervalo.value || 0, sinal: ac.signal,
+          onProgresso: (m, f) => { status.textContent = m; prog.value = f; } });
+        const out = P.utils.montarItens(r.brutas, r.apoios, r.g, F.area || null, r.avisos);
+        out.itens.forEach((it) => { it.incluir = it.problemas.length === 0; });
+        rev = { itens: out.itens, avisos: out.avisos };
+        status.textContent = '';
+        renderRev(slot);
+      } catch (e) { status.className = 'status erro'; status.textContent = e.message; }
+      finally { btnIA.disabled = btnHeuristica.disabled = false; btnCancel.hidden = true; prog.hidden = true; }
+    });
+    const bloco = el('div', { class: 'ia-bloco' },
+      el('h3', { text: 'Leitura com IA (opcional)' }),
+      el('p', { class: 'muted', style: 'margin:0 0 10px' }, 'Use quando a leitura automática errar muitas questões. Crie uma chave gratuita em ', el('a', { href: 'https://console.groq.com/keys', target: '_blank', rel: 'noopener' }, 'console.groq.com/keys'),
+        '. A chave fica só neste navegador. O plano gratuito limita tokens por minuto e chamadas por dia, então a leitura é espaçada: uma prova de 40 questões leva alguns minutos. Você revisa tudo antes de salvar.'),
+      el('div', { class: 'form-grid' },
+        el('label', { class: 'campo', for: 'groq-key' }, 'Chave da Groq', chave),
+        el('label', { class: 'campo', for: 'groq-modelo' }, 'Modelo', modelo),
+        el('label', { class: 'campo', for: 'groq-intervalo' }, 'Segundos entre chamadas', intervalo)),
+      el('label', { class: 'chute', for: 'groq-lembrar', style: 'margin-top:8px' }, lembrar, 'Lembrar a chave neste navegador'));
+    return { bloco, btnIA, btnCancel, prog };
+  }
+
   function secaoLeitura(slot) {
     const status = el('div', { class: 'status', role: 'status' });
     const btn = el('button', { class: 'btn primario', type: 'button', id: 'btn-ler' }, 'Ler prova');
@@ -211,14 +264,16 @@
         const r = P.processarProva(tp, tg, F.area || null);
         r.itens.forEach((it) => { it.incluir = it.problemas.length === 0; });
         rev = { itens: r.itens, avisos: r.avisos };
-        status.textContent = '';
+        const ruins = r.itens.filter((i) => i.problemas.length).length;
+        status.textContent = ruins > r.itens.length * 0.3 ? 'A leitura automática teve dificuldade com ' + ruins + ' de ' + r.itens.length + ' questões. Experimente "Ler com IA".' : '';
         renderRev(slot);
       } catch (e) { status.className = 'status erro'; status.textContent = e.message; }
       finally { btn.disabled = false; }
     });
+    const blocoIA = montaIA(slot, status, btn);
     return el('section', { class: 'card' },
       el('h2', { text: 'Adicionar prova e gabarito' }),
-      el('p', { class: 'muted', text: 'Baixe os PDFs no site do PCI Concursos (ou da banca) e escolha os arquivos abaixo. A leitura acontece no seu navegador e nada é enviado para fora.' }),
+      el('p', { class: 'muted', text: 'Baixe os PDFs no site do PCI Concursos (ou da banca) e escolha os arquivos abaixo. A leitura normal acontece no seu navegador e nada sai dele. Só a "Leitura com IA" envia o texto da prova à Groq.' }),
       el('div', { class: 'form-grid' },
         campoTexto('f-titulo', 'Título da prova', 'titulo', { placeholder: 'Ex.: Analista Judiciário TJ/RO 2021' }),
         el('label', { class: 'campo', for: 'f-banca' }, 'Banca', el('input', { type: 'text', id: 'f-banca', list: 'lista-bancas', value: F.banca, oninput: (e) => { F.banca = e.target.value; } }), el('datalist', { id: 'lista-bancas' }, BANCAS.map((b) => el('option', { value: b })))),
@@ -230,7 +285,9 @@
         el('div', { class: 'form-grid', style: 'margin-top:10px' },
           el('label', { class: 'campo', for: 'txt-prova' }, 'Texto da prova', el('textarea', { id: 'txt-prova', style: 'min-height:160px' })),
           el('label', { class: 'campo', for: 'txt-gab' }, 'Texto do gabarito (ex.: 1 A 2 B 3 C ...)', el('textarea', { id: 'txt-gab', style: 'min-height:160px' })))),
-      el('div', { class: 'linha', style: 'margin-top:14px' }, btn, status));
+      blocoIA.bloco,
+      el('div', { class: 'linha', style: 'margin-top:14px' }, btn, blocoIA.btnIA, blocoIA.btnCancel, status),
+      blocoIA.prog);
   }
 
   function secaoManual() {

@@ -125,3 +125,6 @@ details.cola summary{cursor:pointer;color:var(--accent);font-weight:500}
 .t-bad.pill,.t-ok.pill,.t-warn.pill{--cor:var(--muted)}
 .t-bad.pill{--cor:var(--bad)}.t-ok.pill{--cor:var(--ok)}.t-warn.pill{--cor:var(--warn)}
 .alt-edit input[type=text]{font:16px var(--f-q);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:7px 10px;min-width:0}
+.ia-bloco{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+progress{width:100%;height:8px;margin-top:12px;accent-color:var(--accent)}
+.campo input[type=password],.campo input[type=number]{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px;width:100%}

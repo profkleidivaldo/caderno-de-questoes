@@ -223,57 +223,76 @@
   }
 
   // ---------------------------------------------------------- prova completa -> rascunhos para revisão
+  function lerGabarito(textoProva, textoGab, avisos) {
+    if (textoGab && textoGab.trim()) return parseGabarito(textoGab);
+    const pos = textoProva.match(/\n\s*GABARITO[^\n]*\n/i);
+    const g = pos ? parseGabarito(textoProva.slice(pos.index + pos[0].length)) : { gab: {}, conflitos: [] };
+    if (!Object.keys(g.gab).length) avisos.push('Gabarito não encontrado: envie o PDF do gabarito ou cole o texto dele.');
+    return g;
+  }
+  function registraApoio(apoios, faixa, ls) {
+    const txt = typeof ls === 'string' ? ls : juntar(ls);
+    for (let n = faixa[0]; n <= faixa[1]; n++) apoios[n] = txt;
+  }
   function processarProva(textoProva, textoGab, areaForcada) {
     const tax = carregarTaxonomia();
     const linhas = limpar(textoProva);
     const { preambulo, blocos, avisos } = dividirEmBlocos(linhas, tax);
-    if (!blocos.length) throw new Error('Nenhuma questão encontrada. O formato deste PDF é diferente do esperado: tente "Colar texto" ou digite as questões.');
-
-    let g;
-    if (textoGab && textoGab.trim()) g = parseGabarito(textoGab);
-    else {
-      const pos = textoProva.match(/\n\s*GABARITO[^\n]*\n/i);
-      g = pos ? parseGabarito(textoProva.slice(pos.index + pos[0].length)) : { gab: {}, conflitos: [] };
-      if (!Object.keys(g.gab).length) avisos.push('Gabarito não encontrado: envie o PDF do gabarito ou cole o texto dele.');
-    }
+    if (!blocos.length) throw new Error('Nenhuma questão encontrada. O formato deste PDF é diferente do esperado: tente "Ler com IA", "Colar texto" ou digite as questões.');
+    const g = lerGabarito(textoProva, textoGab, avisos);
     const apoios = {};
-    const registraApoio = (faixa, ls) => { const txt = juntar(ls); for (let n = faixa[0]; n <= faixa[1]; n++) apoios[n] = txt; };
-    { const [j, faixa] = achaApoio(preambulo); if (j !== null) registraApoio(faixa, preambulo.slice(j)); }
-
-    const itens = [];
+    { const [j, faixa] = achaApoio(preambulo); if (j !== null) registraApoio(apoios, faixa, preambulo.slice(j)); }
+    const brutas = [];
     for (const bloco of blocos) {
       const [q, apoioCortado] = parseBloco(bloco);
-      if (apoioCortado) registraApoio(apoioCortado[0], apoioCortado[1]);
+      if (apoioCortado) registraApoio(apoios, apoioCortado[0], apoioCortado[1]);
+      brutas.push(q);
+    }
+    return montarItens(brutas, apoios, g, areaForcada, avisos);
+  }
+
+  // brutas: [{numero, enunciado, alternativas|null, secao?, area_ia?, subarea_ia?}] (vindas da heurística ou da IA)
+  function montarItens(brutas, apoios, g, areaForcada, avisos) {
+    const tax = carregarTaxonomia();
+    const itens = [];
+    for (const q of brutas) {
       const num = q.numero; const resp = g.gab[num]; const problemas = [];
-      const conflito = g.conflitos.includes(num);
-      if (conflito) problemas.push('gabarito com respostas conflitantes (preliminar x definitivo?)');
+      if (g.conflitos.includes(num)) problemas.push('gabarito com respostas conflitantes (preliminar x definitivo?)');
       else if (resp === undefined) problemas.push('sem gabarito');
       let tipo = 'multipla_escolha';
-      if (!q.alternativas) {
-        if (resp === 'C' || resp === 'E') { q.alternativas = { C: 'Certo', E: 'Errado' }; tipo = 'certo_errado'; }
-        else { q.alternativas = {}; problemas.push('alternativas não identificadas'); }
-      } else if (resp && resp !== 'ANULADA' && !(resp in q.alternativas)) problemas.push(`gabarito '${resp}' não existe nas alternativas`);
-      if (q.enunciado.length < 10) problemas.push('enunciado vazio ou muito curto');
-      itens.push({ numero: num, enunciado: q.enunciado, alternativas: q.alternativas, gabarito: resp === 'ANULADA' ? null : (resp || null), anulada: resp === 'ANULADA', tipo, secao: q.secao, problemas });
-    }
-    for (const d of itens) {
-      if (apoios[d.numero]) d.texto_apoio = apoios[d.numero];
+      let alternativas = q.alternativas;
+      if (!alternativas || !Object.keys(alternativas).length) {
+        if (resp === 'C' || resp === 'E') { alternativas = { C: 'Certo', E: 'Errado' }; tipo = 'certo_errado'; }
+        else { alternativas = {}; problemas.push('alternativas não identificadas'); }
+      } else {
+        if (Object.keys(alternativas).sort().join('') === 'CE') tipo = 'certo_errado';
+        if (resp && resp !== 'ANULADA' && !(resp in alternativas)) problemas.push(`gabarito '${resp}' não existe nas alternativas`);
+      }
+      if ((q.enunciado || '').length < 10) problemas.push('enunciado vazio ou muito curto');
+      const d = { numero: num, enunciado: q.enunciado || '', alternativas, gabarito: resp === 'ANULADA' ? null : (resp || null), anulada: resp === 'ANULADA', tipo, secao: q.secao || null, problemas };
+      if (apoios[num]) d.texto_apoio = apoios[num];
       let area, sub, origem;
       const corpo = d.enunciado + ' ' + Object.values(d.alternativas).join(' ');
+      const iaOk = q.area_ia && tax[q.area_ia];
       if (areaForcada) {
         area = areaForcada; origem = 'manual';
         const [a2, s2] = classificarQuestao(d, tax); sub = a2 === area ? s2 : null;
       } else if (d.secao && d.secao !== 'especificos') {
         area = d.secao; origem = 'cabecalho';
         const [a2, s2] = classificarTexto(corpo, tax); sub = a2 === area ? s2 : null;
+      } else if (iaOk) {
+        area = q.area_ia; origem = 'ia';
+        sub = q.subarea_ia && tax[area].subareas[q.subarea_ia] ? q.subarea_ia : null;
       } else {
         [area, sub] = classificarQuestao(d, tax); origem = 'palavras';
         if (area === 'nao_classificada' && d.secao === 'especificos') area = 'especificos';
       }
       d.area = area; d.subarea = sub; d.area_origem = origem;
+      itens.push(d);
     }
     return { itens, avisos };
   }
 
-  window.QCParser = { norm, slug, carregarTaxonomia, classificarQuestao, parseGabarito, processarProva, idQuestao, sha1 };
+  window.QCParser = { norm, slug, carregarTaxonomia, classificarQuestao, parseGabarito, processarProva, idQuestao, sha1,
+    utils: { limpar, areaDoCabecalho, lerGabarito, registraApoio, montarItens, juntar, RE_QUEST_A, RE_QUEST_B } };
 })();
