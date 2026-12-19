@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caderno de questões</title>
+<meta name="claude:search" content="Aplicativo de estudo para concursos públicos: lê provas e gabaritos em PDF, monta quizes de múltipla escolha a partir de um banco de questões em JSON, organizado por área e subárea, e mostra um diagnóstico de pontos fortes e dificuldades de quem responde. Visual de caderno de prova com bolhas de cartão-resposta. Também conhecido como simulador de provas ou banco de questões.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* Plano: papel de prova frio, tinta azul-marinho, caneta azul como acento, bolhas de cartão-resposta em grafite.
+   Layout: coluna única de leitura (até 880px) com navegação em abas no topo. */
+:root{--bg:#eef1f5;--surface:#fff;--ink:#14213d;--muted:#5a6575;--line:#d3d9e2;--accent:#1f4fd8;--omr:#1b1f27;--ok:#17744a;--warn:#9a6700;--bad:#b3261e;--f-ui:"IBM Plex Sans",system-ui,sans-serif;--f-q:"Source Serif 4",Georgia,serif;--f-n:"IBM Plex Mono",ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f131b;--surface:#171d29;--ink:#e7ebf3;--muted:#9aa5b8;--line:#2a3345;--accent:#7ea3ff;--omr:#e7ebf3;--ok:#4cc38a;--warn:#e0b04a;--bad:#ff8174;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f131b;--surface:#171d29;--ink:#e7ebf3;--muted:#9aa5b8;--line:#2a3345;--accent:#7ea3ff;--omr:#e7ebf3;--ok:#4cc38a;--warn:#e0b04a;--bad:#ff8174;color-scheme:dark}
+html,body{margin:0}body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--f-ui)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+  <div class="topo-in">
+    <div class="marca"><span class="marca-nome">Caderno de questões</span><span class="marca-sub" id="marca-sub"></span></div>
+    <nav class="abas" aria-label="Seções">
+      <a href="#inicio" data-aba="inicio">Início</a>
+      <a href="#diagnostico" data-aba="diagnostico">Diagnóstico</a>
+      <a href="#adicionar" data-aba="adicionar">Adicionar</a>
+      <a href="#banco" data-aba="banco">Banco</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="conteudo" aria-live="polite"><p class="vazio">Carregando banco de questões…</p></main>
+<div id="aviso" class="aviso" role="status" hidden></div>
+<script src="vendor/pdf.min.js"></script>
+<script src="areas.js"></script>
+<script src="parser.js"></script>
+<script src="banco.js"></script>
+<script src="app.js"></script>
+<script src="adicionar.js"></script>
+</body>
+</html>
