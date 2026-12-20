@@ -1,0 +1,2556 @@
+{
+ "versao": 1,
+ "atualizado_em": "2026-12-20",
+ "areas": {
+  "portugues": {
+   "nome": "Língua Portuguesa",
+   "subareas": {
+    "interpretacao": "Interpretação de texto",
+    "concordancia": "Concordância",
+    "regencia": "Regência",
+    "pontuacao": "Pontuação",
+    "morfossintaxe": "Morfossintaxe",
+    "coesao": "Coesão e reescrita"
+   }
+  },
+  "raciocinio_logico": {
+   "nome": "Raciocínio Lógico",
+   "subareas": {}
+  },
+  "informatica": {
+   "nome": "Informática",
+   "subareas": {}
+  },
+  "legislacao_mpes": {
+   "nome": "Legislação e Código de Ética do MPES",
+   "subareas": {}
+  },
+  "juridicos_institucionais": {
+   "nome": "Conhecimentos Jurídicos e Institucionais",
+   "subareas": {}
+  },
+  "pedagogia": {
+   "nome": "Pedagogia e Educação (Conhecimentos Específicos)",
+   "subareas": {}
+  }
+ },
+ "provas": [
+  {
+   "id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "titulo": "MPES 2026 — Agente Técnico (Pedagogo) — Tipo 1",
+   "banca": "FGV",
+   "orgao": "MPES",
+   "cargo": "Agente Técnico - Pedagogo",
+   "ano": 2026,
+   "fonte": "agente_tecnico_pedagogo.pdf",
+   "n_questoes": 60,
+   "gabarito_preliminar": true
+  },
+  {
+   "id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "titulo": "DPE-SP 2015 — Agente de Defensoria — Pedagogo (A21) — Tipo 001",
+   "banca": "FCC",
+   "orgao": "DPE-SP",
+   "cargo": "Agente de Defensoria Pública - Pedagogo",
+   "ano": 2015,
+   "fonte": "prova_a21_tipo_001.pdf",
+   "n_questoes": 70
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q_5ed40d9a8dfc",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 1,
+   "area": "portugues",
+   "subarea": "interpretacao",
+   "area_origem": "manual",
+   "enunciado": "“Consideramos estas verdades como evidentes por si: que todos os homens são criados iguais; que são dotados pelo seu Criador de certos direitos inalienáveis; que entre esses direitos estão a vida, a liberdade e a procura da felicidade.” Thomas Jefferson, Declaração de Independência dos EUA. (1776) Sobre a significação e a estruturação desse segmento, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Os três direitos citados ao final do texto são todos os direitos inalienáveis dos homens.",
+    "B": "O fato de a forma verbal “Consideramos” estar no plural indica que são vários os autores do texto.",
+    "C": "O termo “estas verdades” se refere a algo dito anteriormente, que não está registrado neste segmento.",
+    "D": "Ao afirmar que “todos os homens são criados iguais”, o texto indica que todos os homens têm os mesmos direitos.",
+    "E": "Ao dizer que as verdades citadas são “evidentes por si”, o autor do texto indica que elas necessitam de demonstração."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_55d3db378537",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 2,
+   "area": "portugues",
+   "subarea": "interpretacao",
+   "area_origem": "manual",
+   "enunciado": "“O direito de voto para eleger representantes é o direito básico pelo qual os demais são protegidos. Retirar esse direito equivale a reduzir a pessoa à escravidão, pois escravidão consiste em estar sujeito à vontade de outrem.” Thomas Paine. Dissertação sobre os Primeiros Princípios do Governo. (1795) Sobre a significação ou a estruturação desse fragmento textual, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O termo “para eleger representantes” poderia ser adequadamente substituído por “para a eleição de representantes”.",
+    "B": "Ao dizer que o direito de voto é “o direito básico”, o autor indica que a democracia é o melhor dos regimes.",
+    "C": "O termo “os demais” se refere a todas as demais pessoas.",
+    "D": "O termo “são protegidos” poderia ser passado para a voz ativa com a forma “pelo qual se protegiam”.",
+    "E": "A parte final do texto mostra o entendimento pessoal que o autor do texto dá à palavra “escravidão”."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_64be7ed55af0",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 3,
+   "area": "portugues",
+   "subarea": "interpretacao",
+   "area_origem": "manual",
+   "enunciado": "“As leis são como as teias de aranha: as simples mosquinhas e as pequenas borboletas se prendem nelas, enquanto as grandes varejeiras malfazejas as rompem e passam através.” Sobre esse fragmento textual, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A condenação expressa no texto se utiliza de linguagem lógica.",
+    "B": "O autor condena certas leis que não se dirigem a reais problemas da sociedade.",
+    "C": "O fragmento textual acima condena os privilégios de uma classe social sobre outras.",
+    "D": "No segmento “se prendem nelas”, o pronome pessoal “elas” se refere às “simples mosquinhas”.",
+    "E": "Segundo o texto, as leis são como teias de aranha porque servem para prender todos os que cometem crimes."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_39b46aebd023",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 4,
+   "area": "portugues",
+   "subarea": "interpretacao",
+   "area_origem": "manual",
+   "enunciado": "As frases a seguir têm as leis como tema; assinale a frase que mostra uma visão positiva das leis.",
+   "alternativas": {
+    "A": "Em meio às armas, calam-se as leis.",
+    "B": "Existem leis, mas não quem as proveja.",
+    "C": "O mais corrupto dos Estados tem o maior número de leis.",
+    "D": "A quem poderá ser aprazível uma cidade, se não lhe agradam as leis?",
+    "E": "A lei é a razão humana, enquanto governa todos os povos da Terra."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_0d93862ffafb",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 5,
+   "area": "portugues",
+   "subarea": "interpretacao",
+   "area_origem": "manual",
+   "enunciado": "Leia o texto a seguir. “Não devemos fazer da lei um espantalho / Armado para assustar a aves de rapina, / Mas deixado sempre estático, de modo que com o hábito / Ele não seja mais o terror delas, e sim o seu poleiro.” Shakespeare, William. Medida por Medida (Ato 2, Cena 1). A afirmação correta sobre as leis, que está implícita no texto, é que elas devem",
+   "alternativas": {
+    "A": "proteger a todos.",
+    "B": "modificar-se conforme as circunstâncias.",
+    "C": "funcionar, devido ao medo que provocam.",
+    "D": "ser amplamente divulgadas entre os cidadãos.",
+    "E": "ajudar a todos em sua tarefa de obter alimentação."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_58aec4040b5c",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 6,
+   "area": "portugues",
+   "subarea": "interpretacao",
+   "area_origem": "manual",
+   "enunciado": "Uma das marcas de um bom texto é a utilização de palavras em seu sentido adequado; assinale a opção em que a palavra destacada entre « » está adequadamente empregada.",
+   "alternativas": {
+    "A": "As leis «cumpridas» são difíceis de entender.",
+    "B": "É uma autoridade «eminente» e por isso ninguém o respeita.",
+    "C": "A lei tem dois e «apenas» dois fundamentos: a equidade e a utilidade.",
+    "D": "As leis são sempre úteis aos que «possuem» posses e nocivas aos que nada têm.",
+    "E": "Quando vou a um país, não examino se «tem» boas leis, mas se as que lá existem são executadas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_27f63e34980a",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 7,
+   "area": "portugues",
+   "subarea": "interpretacao",
+   "area_origem": "manual",
+   "enunciado": "Assinale a opção que indica a frase que está rigorosamente dentro dos modelos da norma culta.",
+   "alternativas": {
+    "A": "Todos os convidados vestiam trajes à rigor.",
+    "B": "Os policiais estavam cara a cara com os delinquentes.",
+    "C": "Os promotores ficaram receiosos ante seus adversários.",
+    "D": "As festas beneficientes nem sempre produzem dinheiro.",
+    "E": "Entreguei a Constituição as advogadas para que ficassem beminformadas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_df2eac6fd5f1",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 8,
+   "area": "portugues",
+   "subarea": "interpretacao",
+   "area_origem": "manual",
+   "enunciado": "As opções a seguir mostram duas formas corretas de uma mesma frase, à exceção de uma. Assinale-a.",
+   "alternativas": {
+    "A": "Voltamos de Alagoas. / Voltamos das Alagoas.",
+    "B": "Vá até o tribunal e procure o Juiz. / Vá até ao tribunal e procure o Juiz.",
+    "C": "Houve um acidente grave durante o julgamento. / Houve um incidente grave durante o julgamento.",
+    "D": "A Constituição foi criada a 13 de junho de 1888. / A Constituição foi criada em 13 de junho de 1888.",
+    "E": "À exceção de Bernardo, todos estiveram presentes. / Com exceção de Bernardo, todos estiveram presentes."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_5c93c2cd8a3a",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 9,
+   "area": "portugues",
+   "subarea": "interpretacao",
+   "area_origem": "manual",
+   "enunciado": "Leia o segmento a seguir. “Agora que expliquei o título, passo a escrever o livro. Antes disso, porém, digamos os motivos que me põem a pena na mão. Vivo só, com um criado. A casa em que moro é própria; fi-la construir de propósito, levado de um desejo tão particular, que me vexa imprimi-lo, mas vá lá. Um dia, há bastantes anos, lembrou-me reproduzir no Engenho Novo a casa em que me criei na Rua de Matacavalos, dando-lhe o mesmo aspecto e economia daquela outra, que desapareceu.” Machado de Assis. Dom Casmurro. Livraria Garnier. 1ª ed. em 1899. Sobre a estruturação ou a significação desse texto, assinale a afirmativa incorreta.",
+   "alternativas": {
+    "A": "O segmento inicial “Agora que expliquei o título” se refere a algo já dito anteriormente.",
+    "B": "O pronome “isso”, na expressão “Antes disso” se refere à ação de explicar o título do livro.",
+    "C": "O pronome relativo “que” no segmento “que me põem a pena na mão” se refere ao substantivo “motivos”.",
+    "D": "A frase “Vivo só, com um criado” mudaria de sentido se retirássemos a vírgula.",
+    "E": "O pronome indefinido “outra” e o pronome relativo “que” no segmento “daquela outra, que desapareceu” mostram o mesmo antecedente."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_c7494a603a88",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 10,
+   "area": "portugues",
+   "subarea": "interpretacao",
+   "area_origem": "manual",
+   "enunciado": "Os segmentos textuais a seguir foram retirados do romance Dom Casmurro. Assinale aquele que exemplifica o modo descritivo de organização discursiva.",
+   "alternativas": {
+    "A": "Agora que expliquei o título, passo a escrever o livro.",
+    "B": "Fiquei tão alegre com esta ideia, que ainda agora me treme a pena na mão.",
+    "C": "Ia entrar na sala de visitas, quando ouvi proferir o meu nome e escondi-me atrás da porta.",
+    "D": "Cumprimentou-se, sentou-se ao pé de mim, falou da lua e dos ministros e acabou recitando-me versos.",
+    "E": "Não consultes dicionários. Casmurro não está aqui no sentido que eles lhe dão, mas no que lhe pôs o vulgo de homem calado e metido consigo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_f7f9a6834c7e",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 11,
+   "area": "raciocinio_logico",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Um sistema de criptografia atribuiu valores numéricos às letras do alfabeto. Cada letra recebeu um único valor. Letras distintas têm valores distintos. Nesse sistema:  a soma das letras da palavra NARA é 19;  a soma das letras da palavra MARIA é 25;  a soma das letras da palavra MAIARA é 27;  a soma das letras da palavra MARIANA é 31. Com base nessas informações, é correto afirmar que a valor atribuído a R foi",
+   "alternativas": {
+    "A": "10.",
+    "B": "11.",
+    "C": "12.",
+    "D": "13.",
+    "E": "14."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_41141a2d019c",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 12,
+   "area": "raciocinio_logico",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "A figura a seguir ilustra dois retângulos, A e B, dispostos lado a lado de duas formas diferentes. Na Figura 1, o menor lado de B está encostado no maior lado de A, de modo que o maior lado de B, na sua parte inferior, está perfeitamente alinhado com o menor lado de A, na sua parte inferior, formando uma figura em L cujo perímetro é 32 cm. Na Figura 2, o maior lado de B está encostado no maior lado de A, de modo que o menor lado de B, na sua parte inferior, está perfeitamente alinhado com o menor lado de A, na sua parte inferior, formando uma nova figura cujo perímetro é 26 cm. No retângulo B, a diferença entre as medidas do maior lado e do menor lado vale",
+   "alternativas": {
+    "A": "7,5 cm.",
+    "B": "6,0 cm.",
+    "C": "4,5 cm.",
+    "D": "3,0 cm.",
+    "E": "1,5 cm."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "[Descrição da figura] Dois retângulos, A e B, lado a lado. Figura 1: A é um retângulo alto; B, mais baixo e largo, fica encostado na parte inferior do lado direito de A (formato de L). Figura 2: B fica encostado ao lado direito de A, com o lado maior na vertical, alinhado na base de A."
+  },
+  {
+   "id": "q_556d35209ab0",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 13,
+   "area": "raciocinio_logico",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Em um jogo, sorteiam-se ao acaso, sucessivamente e sem reposição, números do conjunto {1,2,3,4,5,6,7,8}. Cada jogador recebe uma cartela com 6 números distintos desse conjunto. Duas cartelas quaisquer nunca têm exatamente os mesmos 6 números. A quantidade máxima de cartelas distintas que se pode ter nesse jogo é",
+   "alternativas": {
+    "A": "28.",
+    "B": "36.",
+    "C": "42.",
+    "D": "48.",
+    "E": "56."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_eb2cc4a488c4",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 14,
+   "area": "raciocinio_logico",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "O \"grau\" do álcool doméstico indica a concentração de etanol presente na mistura com água. No Brasil, essa medida é expressa em INPM. Por exemplo, o álcool 46 INPM possui, a cada 100 gramas de produto, 46 gramas de etanol e 54 gramas de água e outros componentes. Misturando-se 200g de álcool 46 INPM com 300 gramas de álcool 70 INPM, produz-se 500g de álcool com concentração INPM igual a",
+   "alternativas": {
+    "A": "59,4.",
+    "B": "59,6.",
+    "C": "59,8.",
+    "D": "60,2.",
+    "E": "60,4."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_c08f1756e6b6",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 15,
+   "area": "raciocinio_logico",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Considere a proposição P dada por: “Pelo menos um livro da minha biblioteca é sobre Matemática e nenhum dos discos da minha discoteca é importado.” Assinale a opção que contém a negação de P.",
+   "alternativas": {
+    "A": "Pelo menos um livro da minha biblioteca não é sobre Matemática e algum disco da minha discoteca é importado.",
+    "B": "Pelo menos um livro da minha biblioteca não é sobre Matemática ou algum disco da minha discoteca é importado.",
+    "C": "Pelo menos um livro da minha biblioteca não é sobre Matemática e todos os discos da minha discoteca são importados.",
+    "D": "Nenhum livro da minha biblioteca é sobre Matemática ou algum disco da minha discoteca é importado.",
+    "E": "Nenhum livro da minha biblioteca é sobre Matemática e algum disco da minha discoteca é importado."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_d92b6b9cf8ba",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 16,
+   "area": "legislacao_mpes",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "João, servidor do Ministério Público do Estado do Espírito Santo, foi promovido e passou a ocupar uma classe distinta daquela que ocupava, o que levou ao seu enquadramento na nova situação da carreira. À luz dessa constatação, é correto afirmar que João",
+   "alternativas": {
+    "A": "alcançou o vigésimo nível da classe anterior.",
+    "B": "passou a ocupar o nível inicial da classe atual.",
+    "C": "preencheu os requisitos da promoção por merecimento.",
+    "D": "foi promovido em razão da existência de vaga na nova classe.",
+    "E": "obteve o padrão temporal mínimo de 2 (dois) anos na classe anterior."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_475af97fdf0c",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 17,
+   "area": "legislacao_mpes",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Determinada estrutura orgânica do Ministério Público do Estado do Espírito Santo entendeu que seria necessária a revisão de uma meta do Plano Estratégico (PE) da Instituição. Ao analisar os balizamentos estabelecidos pela Portaria nº 8.565/2017, a referida estrutura concluiu, corretamente, que",
+   "alternativas": {
+    "A": "a revisão somente é admitida em relação aos indicadores, não em relação às metas.",
+    "B": "a Assessoria de Gestão Estratégica deve exarar manifestação técnica sobre a proposta.",
+    "C": "o PE é caracterizado pela estabilidade e permanência, sendo incompatível com o instituto da revisão.",
+    "D": "a revisão somente é admitida em relação aos indicadores e às ações estratégicas, não em relação às metas.",
+    "E": "o início do processo de revisão deve ser autorizado na reunião de gestão estratégica, cabendo a deliberação final e irrecorrível à plenária."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_df2de0573909",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 18,
+   "area": "legislacao_mpes",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "O Ministério Público do Estado do Espírito Santo, pelo órgão de execução com atribuição, pretende realizar operações de classificação e avaliação de dados pessoais de alguns investigados em procedimentos de investigação criminal que tramitam no âmbito da Instituição. Ao decidir pela realização dessas atividades, o órgão de execução concluiu, corretamente, que",
+   "alternativas": {
+    "A": "a atividade desenvolvida configura tratamento da informação, logo, por tal razão, é exigida a observância da Lei Geral de Proteção de Dados Pessoais.",
+    "B": "o tratamento da informação, nas circunstâncias indicadas, pressupõe prévia autorização judicial, como é exigido pela Lei Geral de Proteção de Dados Pessoais.",
+    "C": "a atividade desenvolvida somente atrairia a aplicação da Lei Geral de Proteção de Dados Pessoais se houvesse tratamento de dados pessoais, o que não é o caso.",
+    "D": "a Lei Geral de Proteção de Dados Pessoais é aplicada indistintamente a qualquer atividade que tenha por objeto dados pessoais, independente da sua natureza.",
+    "E": "o tratamento de dados pessoais é realizado no âmbito de uma atividade de investigação de infração penal, o que afasta a incidência da Lei Geral de Proteção de Dados Pessoais."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_86025046517d",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 19,
+   "area": "legislacao_mpes",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Ana, servidora ocupante de cargo em comissão no âmbito do Ministério Público do Estado do Espírito Santo (MPES), foi informada sobre uma reunião que seria realizada pelo conselho responsável pela gestão do Fundo Estadual de Reparação de Interesses Difusos Lesados, que teria uma pauta de grande relevância para a atuação finalística da Instituição. Ao delinear as medidas de apoio que tinha o munus de adotar na referida reunião, Ana partiu da premissa correta de que o Fundo",
+   "alternativas": {
+    "A": "conta com a atuação de representante do MPES em seu conselho, apesar de integrar a estrutura do Poder Executivo.",
+    "B": "integra a estrutura do MPES, sendo que o seu conselho conta com a participação de membros da Instituição, do Poder Executivo e de associações.",
+    "C": "é estrutura autônoma e independente, cuja atuação é fiscalizada pelo MPES, que participa das reuniões do seu conselho sem ter direito a voto.",
+    "D": "é parte integrante do Fundo Especial do MPES, sendo que os seus recursos estão finalisticamente comprometidos com a defesa de interesses difusos e coletivos.",
+    "E": "conta com representantes dos três poderes e instituições constitucionalmente autônomas, bem como com representantes da sociedade civil organizada, sendo presidido pelo Procurador-Geral de Justiça."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_eb7bdbf403a0",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 20,
+   "area": "legislacao_mpes",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "No primeiro mês do exercício financeiro X, Inês, que atua em um setor de controle interno do Ministério Público do Estado do Espírito Santo (MPES), recebeu a informação de que a Instituição recebera recursos previstos na lei orçamentária anual (LOA) aprovada pela Assembleia Legislativa. Sobre a situação descrita, à luz da Lei Complementar Estadual nº 95/1997, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Os recursos foram postos à disposição em duodécimo.",
+    "B": "A LOA foi aprovada a partir de projeto de lei apresentado pelo MPES.",
+    "C": "Os recursos foram depositados no Fundo de Despesas Correntes do MPES.",
+    "D": "Os recursos recebidos estão vinculados a despesas e a cotas definidas na programação financeira.",
+    "E": "Os recursos foram solicitados à Secretaria de Estado de Fazenda mediante comprovação das despesas a serem realizadas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_4d0884156787",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 21,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "O trabalho docente inclui tanto as ações pontuais que o professor realiza no cotidiano escolar quanto o modo como essas ações se vinculam a finalidades formativas mais amplas. A primeira dimensão remete à prática pedagógica; a segunda, ao trabalho pedagógico. Assinale a opção que exemplifica a dimensão do trabalho pedagógico.",
+   "alternativas": {
+    "A": "Aplicar uma atividade de revisão para retomar conteúdos trabalhados em aula anterior.",
+    "B": "Organizar uma dinâmica de grupo para favorecer a participação dos estudantes em sala.",
+    "C": "Devolver produções escritas aos estudantes após conferência com critérios previamente definidos.",
+    "D": "Organizar intervenções a partir de uma leitura dos objetivos da escola e das necessidades da turma.",
+    "E": "Selecionar recursos didáticos adequados ao conteúdo previsto para determinada aula."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_4f88b891c078",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 22,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "A visão formalista esvazia a gestão democrática da escola quando toma a previsão legal como suficiente para garantir a realização concreta. Assinale a opção que exemplifica corretamente a visão formalista.",
+   "alternativas": {
+    "A": "A equipe gestora reorganiza processos internos com foco em metas de desempenho e melhoria dos resultados em avaliações externas.",
+    "B": "A direção menciona eleições, conselho escolar e reuniões previstas no regimento, embora as principais decisões continuem restritas à gestão.",
+    "C": "A escola concentra a condução dos processos na figura da direção, valorizando a liderança individual como garantia de unidade institucional.",
+    "D": "A direção recorre a pareceres técnicos para conduzir mudanças pedagógicas, reduzindo o debate com professores e famílias.",
+    "E": "A comunidade escolar debate prioridades, acompanha encaminhamentos e participa da definição de ações institucionais."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_3f46262fedb8",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 23,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "A Constituição Federal estabelece um regime de colaboração para a organização dos sistemas de ensino e a garantia do direito à educação. Com relação a esse regime, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A União atua na coordenação da política nacional de educação, com funções normativa, redistributiva e supletiva.",
+    "B": "O regime de colaboração subordina os sistemas estaduais e municipais de educação ao sistema federal de ensino.",
+    "C": "As responsabilidades são distribuídas conforme a capacidade financeira de cada ente, sem funções predefinidas.",
+    "D": "A cooperação permite que cada ente organize seu sistema de ensino sem necessidade de articulação com os demais.",
+    "E": "A União concentra a oferta direta da educação básica, cabendo aos demais entes executar ações complementares."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_1de5f39752a8",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 24,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Aprenderismo é a tendência de reduzir a educação à aprendizagem individual, deslocando o foco do ensino e das finalidades educativas para resultados mensuráveis, para o desempenho e a satisfação do estudante. As opções a seguir apresentam formulações da lógica aprenderista, à exceção de uma. Assinale-a.",
+   "alternativas": {
+    "A": "Prioriza situações de aprendizagem em que o estudante desenvolve competências por meio de percursos flexíveis.",
+    "B": "Utiliza indicadores de desempenho para acompanhar resultados e orientar ajustes nas práticas pedagógicas.",
+    "C": "Articula a educação como formação que envolve conhecimentos, socialização e constituição do sujeito.",
+    "D": "Valoriza metodologias em que o professor organiza ambientes favoráveis à participação ativa dos estudantes.",
+    "E": "Estrutura o currículo em torno de habilidades observáveis, com acompanhamento sistemático das aprendizagens."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_cc401573514d",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 25,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Leia a afirmativa a seguir. A gestão educacional, diferentemente daquela que se opera em outros tipos de organização, deve ser compreendida como algo que está para além da simples aplicação de métodos administrativos empresariais. Assinale a opção que justifica adequadamente essa afirmativa.",
+   "alternativas": {
+    "A": "A gestão escolar se orienta pelo estabelecimento de finalidades, as quais ultrapassam os procedimentos de gestão operacional.",
+    "B": "A administração da escola deve concentrar-se na definição de prioridades internas, evitando interferências externas ao cotidiano escolar.",
+    "C": "A produção de resultados na escola depende da coerência entre planejamento institucional, acompanhamento das ações e avaliação.",
+    "D": "A organização da escola exige distribuição de responsabilidades, definição de rotinas e articulação entre diferentes setores da instituição.",
+    "E": "A condução pedagógica deve dispensar critérios administrativos, preservando a livre atuação dos profissionais no espaço escolar."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_941cde07272b",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 26,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "A Didática não pode se reduzir à improvisação do professor, nem à aplicação de receitas prontas de ensino. Ela é o campo do conhecimento que orienta e fundamenta as decisões pedagógicas. Assinale a opção que exemplifica, corretamente, essa visão.",
+   "alternativas": {
+    "A": "Conduzir o ensino conforme as demandas imediatas da sala, ajustando as decisões ao fluxo espontâneo das interações.",
+    "B": "Priorizar estratégias de transmissão clara dos conteúdos, tomando a exposição como centro da prática educativa.",
+    "C": "Aplicar sequências didáticas padronizadas, garantindo previsibilidade e estabilidade no desenvolvimento da aula.",
+    "D": "Ajustar as práticas de ensino às preferências dos estudantes, tomando seus interesses como eixo da organização didática.",
+    "E": "Definir estratégias com base na relação entre finalidades educativas, conteúdos escolares e processos em sala de aula."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_997e89a1bccd",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 27,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "A educação não escolar compreende as práticas formativas desenvolvidas fora dos espaços escolares convencionais, de modo a ampliar o campo de atuação pedagógica. Assinale a opção que apresenta uma potencialidade da educação não escolar para o trabalho pedagógico.",
+   "alternativas": {
+    "A": "Transferir a responsabilidade educativa formal para organizações sociais e iniciativas do terceiro setor.",
+    "B": "Substituir a educação escolar em contextos nos quais a aprendizagem formal apresenta baixo rendimento.",
+    "C": "Construir ações formativas mais sensíveis aos territórios e aos vínculos sociais dos grupos atendidos.",
+    "D": "Atender demandas educativas locais por meio de ações sociais desvinculadas do planejamento formativo.",
+    "E": "Priorizar aprendizagens informais, dispensando mediações pedagógicas sistemáticas e intencionais."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_26c88f8b25fe",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 28,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "A avaliação institucional, que toma a escola como objeto de análise, pode funcionar como mediação entre os demais níveis avaliativos devido à sua capacidade de relacionar escalas distintas de planejamento. Assinale a opção que explica, adequadamente, essa função mediadora.",
+   "alternativas": {
+    "A": "Define a qualidade escolar a partir dos indicadores externos, convertendo-os em parâmetro central do planejamento.",
+    "B": "Possibilita compreender resultados a partir das relações entre sala de aula, organização escolar e políticas públicas.",
+    "C": "Substitui a avaliação da aprendizagem por diagnósticos institucionais voltados à gestão administrativa da escola.",
+    "D": "Organiza os dados escolares em relatórios técnicos, preservando sua neutralidade diante do plano pedagógico.",
+    "E": "Desloca a avaliação para o desempenho geral da instituição, reduzindo a relevância dos processos de sala de aula."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_dab29e9c8918",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 29,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "A presença de estudantes com diferentes condições de aprendizagem leva a escola a rever suas formas de organização, suas práticas pedagógicas e também seus modos de avaliação. Assim, a inclusão não se limita ao acesso físico à sala comum, mas envolve, também, a criação de condições para participação e aprendizagem. Segundo a concepção inclusiva, a escola deve",
+   "alternativas": {
+    "A": "preservar uma organização uniforme, oferecendo os mesmos percursos para todos como garantia de igualdade.",
+    "B": "adaptar o estudante às rotinas já estabelecidas, recorrendo a apoios externos quando houver dificuldades persistentes.",
+    "C": "concentrar o atendimento especializado em espaços separados, assegurando o acompanhamento adequado.",
+    "D": "reconhecer as diferenças individuais, desde que elas não alterem a dinâmica regular das atividades escolares.",
+    "E": "organizar o ensino comum com apoios, mediações e ajustes que favoreçam a participação efetiva de todos."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_a17794ec3797",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 30,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "O Novo Plano Nacional de Educação 2026-2036 organizou seus objetivos, suas metas e estratégias em diferentes áreas da política educacional. Entre elas, encontramos a dimensão do financiamento da educação. Assinale a opção que expressa corretamente essa dimensão no Novo PNE.",
+   "alternativas": {
+    "A": "O financiamento aparece associado à ampliação do gasto público em educação em proporção ao PIB.",
+    "B": "O financiamento é tratado como mecanismo de preservação das redes, sem elevação do gasto público.",
+    "C": "O financiamento é tratado como tema complementar, sem meta específica vinculada ao plano nacional.",
+    "D": "O financiamento é deslocado para os planos estaduais e municipais, retirando-o das metas nacionais.",
+    "E": "O financiamento educacional passa a depender prioritariamente do desempenho das redes de ensino."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_5057f2ca031c",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 31,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "A Lei nº 14.818/2024 instituiu o incentivo financeiro-educacional destinado a estudantes do ensino médio público, popularmente conhecido como “pé-de-meia”, com o objetivo de favorecer a permanência e a conclusão escolar. A política estabelece condições para o acesso e a manutenção do benefício. Assinale a opção que apresenta uma violação das condições de acesso e manutenção.",
+   "alternativas": {
+    "A": "Frequência escolar anual limitada a quatro quintos das horas letivas.",
+    "B": "Matrícula realizada no início do ano letivo, sem antecipação no ano anterior.",
+    "C": "Não participação nos exames avaliativos previstos para a etapa cursada.",
+    "D": "Resgate dos aportes mensais ao longo do respectivo ano letivo.",
+    "E": "Participação no Enem restrita ao último ano do ensino médio público."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_533df5c828b8",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 32,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "O construtivismo é uma referência importante nos debates educacionais e nas políticas públicas brasileiras das últimas décadas. Assinale a opção que melhor sintetiza o construtivismo.",
+   "alternativas": {
+    "A": "O ensino deve transmitir conteúdos, favorecendo a apropriação gradual do patrimônio cultural escolar.",
+    "B": "A aprendizagem decorre de estímulos adequados, reforços positivos e objetivos previamente observáveis.",
+    "C": "A escola deve ajustar seus métodos aos interesses dos estudantes, relativizando os conteúdos formais.",
+    "D": "O conhecimento é produzido pelo estudante em interação com o meio, mediante ações e hipóteses.",
+    "E": "A prática pedagógica deve priorizar eficiência didática, avaliando a construção objetiva de resultados."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_8efb19103140",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 33,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Leia o trecho a seguir. A instituição escolar realiza a seleção, a organização e a legitimação curricular de diferentes tipos de saberes. Ela não pode reduzir o saber popular a mera ilustração do saber científico, nem tratar o conhecimento científico como simples conteúdo a ser transmitido. Assinale a opção que exemplifica corretamente esse procedimento.",
+   "alternativas": {
+    "A": "Ao abordar saberes tradicionais sobre alimentação, a escola os utiliza como introdução motivadora antes de substituí-los por explicações científicas.",
+    "B": "Ao ensinar conceitos de ciências naturais, a escola organiza definições simplificadas para que os estudantes reproduzam corretamente o conteúdo.",
+    "C": "Ao tratar de práticas culturais locais, a escola preserva seus significados originais, evitando confrontá-los com outros modos de conhecimento.",
+    "D": "Ao trabalhar plantas medicinais conhecidas pela comunidade, a escola analisa seus usos sociais, discute seus limites e relaciona o tema a conhecimentos científicos pertinentes.",
+    "E": "Ao apresentar conteúdos científicos, a escola desconsidera experiências cotidianas dos estudantes para preservar o rigor conceitual da disciplina."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_e292011326d5",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 34,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Relacione as competências socioafetivas, listadas a seguir, aos exemplos que as demonstram. 1. Autoconsciência 2. Consciência social 3. Autogestão 4. Habilidades de relacionamento ( ) Perceber a frustração diante de uma atividade e reconhecer a necessidade de ajuda para avançar. ( ) Organizar o tempo de estudo, controlar a ansiedade diante de uma prova e manter o foco na tarefa. ( ) Escutar a opinião dos colegas, cooperar no trabalho em grupo e ajudar a resolver divergências. ( ) Considerar as dificuldades de um colega, respeitar sua forma de participação e evitar atitudes discriminatórias. Assinale a opção que indica a relação correta, na ordem apresentada.",
+   "alternativas": {
+    "A": "1, 2, 4 e 3.",
+    "B": "1, 3, 4 e 2.",
+    "C": "3, 2, 4 e 1.",
+    "D": "3, 1, 4 e 2.",
+    "E": "2, 3, 4 e 1."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_56d4e06d6feb",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 35,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "O bullying é um fenômeno que afeta a convivência escolar e impõe desafios à construção de ambientes educativos inclusivos. Assinale a opção que apresenta o entendimento contemporâneo sobre o bullying.",
+   "alternativas": {
+    "A": "Conflito pontual entre estudantes, cuja resolução depende principalmente de conciliação imediata entre os envolvidos.",
+    "B": "Prática individual de indisciplina, que deve ser enfrentada com punição direta e afastamento do agressor.",
+    "C": "Dinâmica de violência entre pares atravessada por aspectos emocionais, familiares, escolares e comunitários.",
+    "D": "Manifestação típica da socialização escolar, que tende a diminuir conforme os estudantes amadurecem.",
+    "E": "Dificuldade de adaptação da vítima ao grupo, exigindo fortalecimento emocional diante das provocações."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_3a8079901c49",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 36,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Com relação à obrigatoriedade da educação escolar no Brasil, conforme a Lei de Diretrizes e Bases da Educação (Lei nº 9.394/1996), analise os itens a seguir. I. A educação básica obrigatória e gratuita compreende a préescola, o ensino fundamental e o ensino médio. II. A obrigatoriedade se aplica à faixa dos 6 aos 17 anos, cabendo à família decidir pela matrícula nos anos que antecedem. III. A educação de jovens e adultos integra a educação básica obrigatória, devendo ser ofertada a todos os maiores de 18 anos. Está correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_2103d1df0a32",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 37,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "A elaboração de diferentes documentos faz parte da atuação técnica do pedagogo em instituições públicas. Esses documentos variam em suas características formais, mas sobretudo em sua finalidade. Assinale a opção que caracteriza, corretamente, um desses documentos técnicos.",
+   "alternativas": {
+    "A": "O parecer técnico apresenta manifestação fundamentada sobre assunto específico, indicando análise, justificativa e possível encaminhamento.",
+    "B": "O relatório de vistoria tem como finalidade emitir decisão conclusiva, substituindo a apreciação da autoridade responsável.",
+    "C": "O laudo técnico corresponde a relato informal de atividades, dispensando critérios de análise e fundamentação especializada.",
+    "D": "O relatório de inspeção limita-se ao registro descritivo do ambiente, sem relação com avaliação das condições observadas.",
+    "E": "O parecer técnico organiza dados e ocorrências em sequência cronológica, evitando expressar posicionamento sobre o objeto analisado."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_703d020234e4",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 38,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "No processo formativo dos estudantes, a relação entre escola, família e comunidade se caracteriza pela corresponsabilidade educativa. Assinale a opção que expressa corretamente essa relação.",
+   "alternativas": {
+    "A": "A escola cria espaços permanentes de diálogo para compreender as necessidades dos estudantes e construir formas compartilhadas de acompanhamento.",
+    "B": "A família acompanha a vida escolar dos estudantes, enquanto a escola assume a responsabilidade principal pela formação acadêmica.",
+    "C": "A escola distribui tarefas entre os diferentes grupos, definindo previamente o que cabe às famílias e o que cabe à comunidade.",
+    "D": "As ações comunitárias são usadas para complementar projetos escolares, sem alterar a organização do acompanhamento dos estudantes.",
+    "E": "A escola preserva a condução do processo pedagógico, acionando família e comunidade quando precisa de auxílio em situações específicas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_8a170ab41fc7",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 39,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Considere a situação a seguir. Uma servidora responsável por analisar a execução de um programa de formação institucional percebeu inconsistências nos registros de frequência e na avaliação dos instrutores. Durante a elaboração do relatório técnico, foi procurada por um fornecedor interessado na renovação do contrato, que lhe ofereceu inscrição gratuita em um curso da área. A servidora recusou formalmente o benefício, mas deixou de registrar que já havia prestado consultoria particular à empresa no ano anterior. Além disso, para evitar conflito com sua chefia, redigiu o documento de modo genérico, omitindo dados que poderiam comprometer a continuidade do contrato. Nessa situação, a conduta da servidora violou, principalmente, o dever de",
+   "alternativas": {
+    "A": "manter a urbanidade no trato com particulares, proteger a imagem do órgão e evitar conclusões prejudiciais à gestão.",
+    "B": "preservar o sigilo funcional, evitar a exposição indevida do fornecedor e respeitar a hierarquia administrativa.",
+    "C": "recusar as vantagens diretas, conservar os documentos institucionais e cumprir formalmente as atribuições do cargo.",
+    "D": "submeter suas conclusões à chefia, adotar uma linguagem prudente e impedir a divulgação de informações internas.",
+    "E": "informar o conflito de interesses, manifestar-se com precisão e objetividade e resguardar o interesse público."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_a3c713ab4974",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 40,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Segundo o Estatuto da Criança e do Adolescente (Lei nº 8.069/1990), a escola tem o dever de comunicar certas situações ao Conselho Tutelar. Com relação ao tema, analise os itens a seguir. I. Um estudante relatou agressões em casa e chegou à escola com marcas visíveis no corpo. II. A escola suspeitou que uma aluna sofre, como punição, humilhações constantes em casa. III. Uma aluna ficou sem usar seu smartphone, prolongadamente, por decisão dos pais. A escola deve comunicar ao Conselho Tutelar a(s) situação(ões) apresentada(s) em",
+   "alternativas": {
+    "A": "II, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_835e2d1fc432",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 41,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Leia o trecho a seguir. Tanto a tentativa de superação das “deficiências” pela educação compensatória quanto a tentativa de superação das “diferenças” pela educação para o bidialetalismo funcional preservam a discriminação e legitimam a dominação, pois ambas aceitam como legítimo um único saber linguístico: o saber das classes dominantes. Nos dois casos, o efeito é o mesmo: afastar qualquer ameaça à estrutura social. Então, a divergência entre as duas teorias está na interpretação que dão às desigualdades: deficiências ou diferenças. Adaptado de SOARES, Magda. Linguagem e Escola. Uma perspectiva social. São Paulo: Ática, 1986, p.54. Segundo o trecho, as duas propostas pedagógicas buscam",
+   "alternativas": {
+    "A": "ampliar o repertório linguístico-institucional das escolas, de modo a romper com a ideia de que a norma-padrão é a única forma de conhecimento linguístico.",
+    "B": "privilegiar a autonomia do estudante no estudo da gramática, concebendo-a como meio de acesso e compreensão das variedades linguísticas existentes.",
+    "C": "reconhecer a diversidade linguística como expressão legítima das culturas e inculcar nos estudantes códigos de apreensão capazes de incorporar seus contextos socioculturais.",
+    "D": "romper com a função prescritiva da escola, mediante a mobilização da comunicação pedagógica como instrumento de nivelamento dos estudantes.",
+    "E": "superar as desigualdades escolares por meio da apropriação de um padrão linguístico socialmente reconhecido como legítimo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_8c158061cc78",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 42,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Leia o trecho a seguir. Podemos conectar a “Nova Educação” ao movimento geral dos acontecimentos? Se pudermos, ela perderá seu caráter isolado e deixará de ser uma questão que surge apenas das mentes excessivamente engenhosas dos pedagogos lidando com alunos específicos. Ela aparecerá como parte integrante de toda a evolução social e, em suas características mais gerais, como algo inevitável. Adaptado de DEWEY, John. The school and society. Chicago: The University of Chicago Press, 1900, p. 19. Com base no trecho, assinale a opção que apresenta, corretamente, um aspecto da Nova Educação na perspectiva de John Dewey.",
+   "alternativas": {
+    "A": "Centralidade do currículo acadêmico tradicional como meio de transmitir uma cultura letrada e civilizatória aos estudantes.",
+    "B": "Defesa do trabalho manual como treinamento técnico voltado prioritariamente à formação de mão de obra para o mercado.",
+    "C": "Valorização da experiência prática desvinculada da mediação docente, como forma de substituir o conhecimento teórico pela ação espontânea.",
+    "D": "Organização da aprendizagem por meio da experiência, da cooperação e da participação democrática, com articulação entre escola e vida social.",
+    "E": "Estímulo à competição entre os estudantes como forma de superar a passividade, promover o rendimento individual e incentivar a busca por melhores resultados escolares."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_7b8ff5e256e5",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 43,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Leia o caso a seguir. O professor, após uma conversa inicial sobre os hábitos dos estudantes na internet, desenvolveu uma sequência didática sobre o uso crítico das redes sociais. Nessa etapa, organizou aulas expositivas dialogadas, análise de exemplos reais e atividades orientadas, abordando conceitos como fonte, checagem de fatos, algoritmo, bolha informacional e desinformação. Também ensinou procedimentos de verificação, como conferir a data de publicação e comparar informações em diferentes veículos, oferecendo instrumentos teóricos e práticos para a compreensão crítica das informações que circulam nas redes sociais. Com base no método histórico-crítico de Dermeval Saviani, assinale a opção que identifica corretamente a etapa evidenciada no caso.",
+   "alternativas": {
+    "A": "Prática social inicial, etapa em que o professor parte da realidade dos estudantes para iniciar o tema estudado, considerando seus conhecimentos prévios e experiências.",
+    "B": "Problematização, etapa em que o professor levanta questões, contradições e problemas presentes na realidade, estimulando a reflexão crítica sobre o tema estudado.",
+    "C": "Instrumentalização, etapa em que o professor sistematiza conhecimentos científicos, conceitos e procedimentos necessários à compreensão crítica do objeto de estudo.",
+    "D": "Catarse, etapa em que os estudantes reelaboram criticamente o conhecimento, alcançando uma nova compreensão mais elaborada da realidade.",
+    "E": "Prática social final, etapa em que os estudantes aplicam o conhecimento apropriado à realidade, transformando sua compreensão e sua atuação social."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_3b3db96ecfae",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 44,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Sobre as diferentes formas de violência que afetam o ambiente escolar e sobre as responsabilidades da escola diante dessas situações, analise as afirmativas a seguir. I. A violência extrema e os conflitos interpessoais na escola envolvem ataques premeditados à comunidade educativa, associados a ideologias extremistas, e devem ser enfrentados prioritariamente por protocolos de segurança. II. O cyberbullying consiste em intimidação sistemática em ambiente digital, cabendo à escola adotar medidas de conscientização, prevenção e combate, mesmo quando ocorre fora do espaço escolar. III. A violência territorial no entorno escolar, embora externa à escola, afeta seu funcionamento, comprometendo o calendário, a frequência e a segurança da comunidade educativa. Está correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_99a1839b9551",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 45,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Quanto à relação entre aprendizagem e desenvolvimento, assinale a afirmativa correta. a opção que descreve, corretamente, uma abordagem da Psicologia da Educação e do Desenvolvimento Humano.",
+   "alternativas": {
+    "A": "Na abordagem construtivista, aprender é modificar comportamentos observáveis por meio de condicionamentos, reforços e respostas a estímulos externos.",
+    "B": "Na abordagem behaviorista, o desenvolvimento antecede e condiciona a aprendizagem, pois esta depende da maturação biológica do sujeito.",
+    "C": "Na abordagem histórico-cultural, a aprendizagem é um processo mediado socioculturalmente, que impulsiona o desenvolvimento das funções psicológicas superiores.",
+    "D": "Na abordagem inatista, o processo educativo depende principalmente dos estímulos oferecidos pelo ambiente, que moldam o comportamento do estudante.",
+    "E": "Na abordagem empirista, a aprendizagem decorre da construção de estruturas cognitivas pelo sujeito, a partir de processos internos de assimilação e acomodação."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_d61491a916b7",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 46,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Leia o trecho a seguir. O Índice de Desenvolvimento da Educação Básica (IDEB) é o mais importante indicador educacional de educação básica. Não há nenhuma política pública que tenha êxito sem ter metas, sem ter objetivos, sem ter planejamento, sem ter estratégia. Portanto, seus números vão nortear o planejamento, os caminhos, os passos seguintes para a educação básica do nosso país. Fonte: https://www.gov.br/secom/pt-br/acompanhe-asecom/noticias/2024/08/ideb-2023-brasil-alcanca-meta-prevista-nos-anos-iniciaisdo-ensino-fundamental Com base no trecho, assinale a opção que apresenta corretamente um elemento considerado no cálculo do IDEB.",
+   "alternativas": {
+    "A": "O acesso e a permanência dos estudantes, avaliados por indicadores de matrícula, frequência e evasão escolar.",
+    "B": "A aprendizagem significativa, verificada pela capacidade dos estudantes de se apropriar criticamente dos conteúdos de todas as disciplinas do currículo escolar.",
+    "C": "A equidade educacional, observada na consideração das desigualdades sociais, raciais e territoriais dos estudantes.",
+    "D": "O fluxo escolar, expresso pelas taxas de aprovação, em articulação com o desempenho dos estudantes em avaliações padronizadas.",
+    "E": "A gestão democrática, aferida pelo grau de participação da comunidade escolar nos processos decisórios da instituição."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_171218d185db",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 47,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Sobre a avaliação diagnóstica, na perspectiva de Cipriano Carlos Luckesi, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "É um instrumento de controle escolar voltado à atribuição de notas, à promoção ou à retenção dos estudantes ao final do período letivo.",
+    "B": "É um modelo de avaliação baseado na pedagogia do exame, em que o desempenho do estudante é medido prioritariamente para fins de aprovação escolar.",
+    "C": "É uma prática avaliativa permissiva que secundariza as dificuldades do estudante em favor de suas potencialidades, como forma de engajá-lo no processo educativo.",
+    "D": "É um procedimento de verificação pontual que registra o desempenho do estudante em determinado momento e o toma como expressão da assimilação do conhecimento.",
+    "E": "É um processo de investigação da aprendizagem que identifica as dificuldades e as possibilidades dos estudantes e orienta as intervenções pedagógicas voltadas para a sua superação."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_2e64fcf360bf",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 48,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Leia o trecho a seguir. A Gestão Democrática é norteadora das práticas organizacionais escolares do cenário educacional brasileiro desde a Constituição da República de 1988. Reconhece-se o texto constitucional como um documento inicial para o debate sobre o tema em âmbito nacional, uma vez que este possibilita uma visão macro da educação brasileira. Adaptado de RODRIGUES, Rodrigo; Luana Silva. “Paulo Freire e gestão democrática: aproximações epistemológicas e formativas”, Rev. Bras. Polít. Adm. Educ. v. 37, n. 2, 2021, pp. 834-835. Com base no trecho, assinale a opção que caracteriza corretamente a gestão democrática prevista na Constituição Federal de 1988.",
+   "alternativas": {
+    "A": "A Carta Magna constitucionalizou a gestão democrática do ensino público como princípio aberto, dependente de mediação normativa pelos sistemas de ensino.",
+    "B": "O documento normativo introduziu uma concepção gerencial de gestão escolar, subordinando os processos decisórios às exigências da produtividade educacional.",
+    "C": "A Constituição Federal dissociou concepção e execução do trabalho educativo, separando formulação e realização das ações pedagógicas com vistas à eficiência administrativa.",
+    "D": "O texto constitucional conferiu soberania institucional às escolas, assegurando-lhes autonomia plena para definir seus dirigentes, seus critérios de gestão e suas diretrizes.",
+    "E": "A norma constitucional instituiu um modelo centralizador de gestão educacional, orientado à padronização das políticas escolares para atender às demandas nacionais."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_eacf7803a79b",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 49,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Observe a imagem a seguir. Fonte: Gonzales-Day, Ken, Erased Lynchings, Smithsonian American Art Museum, 2006. A imagem é uma intervenção digital de Ken Gonzales-Day em cartões-postais históricos que retratavam linchamentos ocorridos nos Estados Unidos, nos séculos XIX e XX. Ao remover digitalmente as vítimas das fotografias originais, o artista desloca o olhar para a multidão. Em uma aula sobre imagens como documentos históricos, o professor propõe analisar a obra considerando os efeitos de sentido da intervenção artística. Considerando a atividade, analise as afirmativas a seguir sobre as competências socioemocionais mobilizadas, conforme a BNCC. I. Estimula o autocontrole emocional dos estudantes ao orientar uma análise objetiva da imagem e evitar percepções subjetivas diante do fenômeno histórico representado. II. Favorece a consciência social ao apresentar o apagamento do sofrimento na imagem como estratégia adequada para superar o passado violento e promover justiça social. III. Promove a tomada de decisão responsável ao orientar os estudantes a considerar critérios éticos no uso de registros de violência e seus impactos na construção da memória coletiva. Está correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e III, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "[Descrição da imagem] Fotografia antiga em preto e branco: um grupo de homens de chapéu e paletó, de costas e de perfil, aglomerados diante de uma grande árvore sem folhas. A vítima foi removida digitalmente da imagem original (obra \"Erased Lynchings\", de Ken Gonzales-Day, 2006)."
+  },
+  {
+   "id": "q_21820bfecfa1",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 50,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Leia o caso a seguir. João, de 17 anos, está matriculado no 2º ano do ensino médio em uma escola pública estadual. Nos últimos meses, a equipe pedagógica observou um aumento significativo em suas faltas e queda no rendimento escolar. Ao ser chamado para conversar com a coordenação, o estudante relatou que passou a trabalhar como auxiliar em uma padaria, a fim de complementar a renda familiar. Devido à carga horária de trabalho, João frequentemente chega atrasado à escola ou não consegue comparecer às aulas. Com base no caso apresentado e na Lei de Diretrizes e Bases da Educação Nacional (LDB), assinale a opção que indica corretamente a medida a ser adotada pela escola.",
+   "alternativas": {
+    "A": "Aplicar sanções à família, nos termos do Estatuto da Criança e do Adolescente (ECA), em razão da proibição do exercício de atividade laboral por menor de idade.",
+    "B": "Encaminhar o estudante para interrupção temporária dos estudos, sob a justificativa de incompatibilidade entre a rotina dos estudantes e o horário regular das aulas.",
+    "C": "Promover estratégias individualizadas que garantam sua permanência na escola, como a oferta de ensino noturno regular, adequado à sua condição.",
+    "D": "Recorrer a procedimentos padronizados para estudantes que não conseguem frequentar as aulas no turno regular, como o encaminhamento para a Educação de Jovens e Adultos (EJA).",
+    "E": "Tomar medidas disciplinares ao estudante em razão das faltas, com o objetivo de assegurar o cumprimento da carga horária obrigatória."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_13a8e6b1ef56",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 51,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Leia o trecho a seguir. Porque alfabetização e letramento são conceitos frequentemente confundidos e sobrepostos, é importante distingui-los, ao mesmo tempo que é importante aproximá-los: a distinção é necessária porque a introdução, no campo da educação, do conceito de letramento tem ameaçado perigosamente a especificidade do processo de alfabetização; por outro lado, a aproximação é necessária porque não só o processo de alfabetização, embora distinto e específico, altera-se e reconfigura-se no quadro do conceito de letramento, como também este é dependente daquele. Fonte: SOARES, Magda. “A reinvenção da alfabetização”. Revista Presença Pedagógica, v.9, n.52, 2003. Com base no trecho, assinale a opção que apresenta corretamente distinções e aproximações entre alfabetização e letramento.",
+   "alternativas": {
+    "A": "A alfabetização e o letramento distinguem-se porque a primeira se refere à apropriação do sistema de escrita alfabética e o segundo ao uso social da leitura e da escrita, mas aproximam-se por serem processos interdependentes.",
+    "B": "A alfabetização e o letramento distinguem-se apenas em termos conceituais, mas aproximam-se porque ambos designam o mesmo processo técnico de decodificação e codificação da escrita.",
+    "C": "A alfabetização e o letramento distinguem-se porque pertencem a campos pedagógicos incompatíveis, mas aproximam-se porque produzem os mesmos efeitos formativos.",
+    "D": "A alfabetização e o letramento distinguem-se porque correspondem a processos distintos de relação com a leitura e a escrita, mas aproximam-se por poderem ocorrer sem ensino sistemático.",
+    "E": "A alfabetização e o letramento distinguem-se porque ocorrem em etapas sucessivas e independentes, mas aproximam-se quando o domínio completo do código escrito permite iniciar práticas sociais de leitura e escrita."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_809df24367e3",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 52,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Leia o trecho a seguir. A associação entre educação integral e desenvolvimento integral se ancora na oferta regular e contínua de oportunidades para um crescimento humano tecido na experiência sócio-histórica, na articulação das diversas dimensões da vida e na interdependência entre processos e contextos de vida. Fonte: GUARÁ, Isa Maria F. Rosa. “Educação e desenvolvimento integral: articulando saberes na escola e além da escola”. Em Aberto, v. 22, n. 80, 2009, p. 78. Com base no trecho, analise as afirmativas a seguir sobre a associação entre educação integral e desenvolvimento integral do aluno. I. A educação integral requer a oferta de vivências educativas diversificadas, capazes de considerar os aspectos constitutivos do desenvolvimento humano, como a ética e a estética. II. A educação integral consiste na ampliação do tempo escolar como finalidade em si mesma e considera a permanência prolongada do aluno na escola condição suficiente para assegurar seu desenvolvimento pleno. III. A educação integral centraliza a dimensão cognitiva da aprendizagem como critério principal da ação educativa, orientando-a pelos objetivos de desempenho escolar. Está correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_52487e15a119",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 53,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Leia o caso a seguir. Durante uma formação continuada, professores de uma rede pública discutiram o uso de ferramentas de inteligência artificial generativa no trabalho pedagógico. Além disso, os formadores problematizaram questões éticas relacionadas ao uso dessas tecnologias, como transparência, responsabilidade, vieses algorítmicos e os efeitos dos algoritmos preditivos na interação dos estudantes com as interfaces digitais. Com base no caso, assinale a opção que apresenta, corretamente, uma potencialidade do uso dessas ferramentas no trabalho pedagógico.",
+   "alternativas": {
+    "A": "Conferir independência aos estudantes na interação com interfaces digitais, uma vez que estas promovem autonomia e aprendizagem intuitiva.",
+    "B": "Priorizar o domínio operacional das ferramentas digitais, uma vez que a eficiência técnica deve se sobrepor à intencionalidade pedagógica.",
+    "C": "Utilizar a análise de vieses algorítmicos para desenvolver leitura crítica das respostas da inteligência artificial e de seus efeitos na reprodução de desigualdades.",
+    "D": "Automatizar a avaliação da aprendizagem, permitindo que algoritmos preditivos definam, de modo imparcial, o percurso formativo mais adequado a cada estudante.",
+    "E": "Orientar decisões pedagógicas tomando a transparência como garantia de confiabilidade técnica, uma vez que os resultados da inteligência artificial são objetivos e idôneos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_929eae84ab3f",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 54,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Assinale a opção que apresenta, corretamente, uma política pública educacional brasileira.",
+   "alternativas": {
+    "A": "O Fundo de Financiamento Estudantil (FIES) financia integralmente a graduação em cursos de educação superior não gratuitos, presenciais ou a distância, com o objetivo de promover o acesso às universidades.",
+    "B": "O Programa Nacional de Alimentação Escolar (PNAE) repassa recursos federais aos estados e municípios para garantir alimentação escolar aos estudantes da educação básica e contribuir para a formação de hábitos alimentares saudáveis.",
+    "C": "O Programa Nacional de Apoio ao Transporte do Escolar (PNATE) oferece recursos para o transporte escolar de estudantes que residem longe da escola, em áreas urbanas e rurais, com o objetivo de garantir sua permanência escolar.",
+    "D": "O Programa Nacional do Livro e do Material Didático (PNLD) caracteriza-se pela transferência de recursos às escolas para a aquisição discricionária de quaisquer obras didáticas e literárias, para atender as demandas pedagógicas específicas.",
+    "E": "O Programa Universidade para Todos (ProUni) concede bolsas de estudo integrais e parciais para cursos de graduação em instituições de educação superior, com seleção baseada no desempenho escolar obtido no ensino médio."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_fb052b211fab",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 55,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Leia o trecho a seguir. Acompanhando as novidades que têm surgido no campo da docência, tem-se destacado a recente incorporação de uma metodologia ativa na literatura acadêmica, denominada Aprendizagem Baseada em Equipes, ou TBL — do inglês Team-Based Learning. Trata-se de uma estratégia construtivista concebida para ser desenvolvida com base na teoria da aprendizagem de David A. Kolb. Adaptado de BERNÁRDEZ-GÓMEZ, A.; BELMONTE- ALMAGRO, M. Luisa. Aprendizaje basado en equipos como estrategia de trabajo en las aulas. Revista Brasileira de Educação, v. 31, 2026, p.2. Com base no trecho, assinale a opção que relaciona, corretamente, a aprendizagem baseada em equipes à teoria da aprendizagem experiencial de David A. Kolb.",
+   "alternativas": {
+    "A": "A TBL aplica a teoria de Kolb ao priorizar a exposição docente como eixo da aprendizagem, seguida da reprodução dos conceitos em avaliações padronizadas.",
+    "B": "A TBL aproxima-se da teoria de Kolb por organizar o ensino em etapas rígidas de memorização, repetição e verificação do conteúdo transmitido pelo professor.",
+    "C": "A TBL expressa a teoria de Kolb ao compreender a prática educativa como atividade instintiva e desvinculada de objetivos definidos e das demandas sociais.",
+    "D": "A TBL fundamenta-se na teoria de Kolb ao articular preparação prévia, colaboração, reflexão sobre a experiência e tomada de decisões em situações-problema.",
+    "E": "A TBL relaciona-se à teoria de Kolb ao subordinar integralmente a aprendizagem individual ao desempenho coletivo dos grupos de estudantes."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_83bb6b259527",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 56,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Leia o trecho a seguir. A incorporação ou não das culturas e história dos povos indígenas no currículo deve ser compreendida no campo das disputas políticas e ideológicas. Nesse sentido, as discussões sobre decolonialidade são ferramentas conceituais que nos permitem uma compreensão complexa e histórica da realidade escolar. Adaptado de RUSSO, Kelly; PALADINO, Mariana. “A lei nº 11.645 e a visão dos professores do Rio de Janeiro sobre a temática indígena na escola”. Revista Brasileira de Educação, v. 21 n. 67 2016, p. 902. Com base no trecho, assinale a opção que apresenta corretamente uma abordagem decolonial para o tratamento das culturas e histórias indígenas no currículo escolar.",
+   "alternativas": {
+    "A": "Ampliar a presença de temas étnico-raciais no calendário escolar, por meio de projetos culturais voltados à valorização da diversidade brasileira.",
+    "B": "Apresentar os grupos étnico-raciais sob uma perspectiva essencialista e vinculá-los a costumes e símbolos para favorecer o reconhecimento da diversidade na escola.",
+    "C": "Integrar manifestações culturais indígenas ao currículo, enfatizando sua contribuição para a formação de uma identidade nacional comum.",
+    "D": "Reconhecer narrativas indígenas como expressões culturais relevantes e situá-las no campo do folclore e das tradições populares brasileiras.",
+    "E": "Valorizar saberes, histórias e epistemologias indígenas e problematizar hierarquias presentes na produção do conhecimento escolar."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_b845e9f88f56",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 57,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Leia o trecho a seguir. As políticas públicas vinculadas à educação especial vêm sofrendo mudanças conceituais, sobretudo nas últimas três décadas no Brasil. Adaptado de BOFF, Ana Paula; MACHADO, Andreia. “Educação especial na perspectiva inclusiva: uma revisão pautada no direito de todos à educação”. Educar em Revista, v. 40, 2024, p.2. Com base no trecho, é correto afirmar que a educação especial na perspectiva da educação inclusiva",
+   "alternativas": {
+    "A": "atribui centralidade à autonomia da pessoa com deficiência e compreende que sua inclusão depende de sua adaptação às exigências sociais e educacionais.",
+    "B": "concentra-se nos impedimentos individuais decorrentes da deficiência e busca estratégias de desenvolvimento que respeitem as limitações do estudante no ambiente escolar.",
+    "C": "considera a reabilitação educacional o meio de corrigir inadequações individuais associadas à deficiência e viabilizar o desenvolvimento do estudante.",
+    "D": "desloca-se do modelo médico para o modelo social da deficiência e a compreende como resultado da interação entre impedimentos e barreiras à participação plena.",
+    "E": "organiza a escolarização dos estudantes com deficiência prioritariamente em espaços especiais, separados do ensino comum, como forma de garantir atendimento especializado."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_64ecca8b61b8",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 58,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Leia o trecho a seguir. Vemos as escolas como um espelho da sociedade, especialmente o currículo oculto das escolas. A \"sociedade\" precisa de trabalhadores dóceis; as escolas através de suas relações sociais e de seu currículo oculto, garantem de alguma forma a produção dessa docilidade. Trabalhadores obedientes no mercado de trabalho são espelhados no \"mercado de ideias\" da escola. Adaptado de APPLE, Michael. Educação e poder. Porto Alegre: Artes Médicas, 1989, p. 83. Com base no trecho, é correto afirmar que o currículo oculto é um conjunto de",
+   "alternativas": {
+    "A": "conhecimentos que veiculam, de forma explícita, referenciais educacionais de caráter determinista.",
+    "B": "disposições e inclinações orientadas à inserção funcional dos alunos em uma ordem social e econômica estratificada.",
+    "C": "instrumentos críticos de natureza formal que permitem ao aluno problematizar a concepção utilitarista da sociedade.",
+    "D": "orientações ideológicas de matriz progressista voltadas a fomentar a agência criativa do aluno.",
+    "E": "práticas institucionais formais voltadas à integração dos alunos à escola, concebida como espaço de socialização."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_7e52d29d4f2d",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 59,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Leia o trecho a seguir. A partir dos elementos constitutivos do ato didático, há uma intensa articulação com outros campos científicos tais como a teoria do conhecimento, a psicologia da aprendizagem e do desenvolvimento, a sociologia etc., visando à compreensão do fenômeno ensino. Desse modo, a didática é uma disciplina de integração, articulando numa teoria geral de ensino as várias ciências da educação e compondo-se com as metodologias específicas das disciplinas curriculares. Adaptado de LIBÂNEO, José Carlos. Conteúdos, formação de competências cognitivas e ensino com pesquisa: unindo ensino e modos de investigação. São Paulo, Cadernos Pedagogia Universitária, USP, 2009, p. 14. Com base no trecho, analise as afirmativas a seguir sobre a relação entre conhecimento disciplinar e ensino. I. O ensino exige que o professor, além de dominar o conteúdo da disciplina, saiba atuar no contexto institucional da escola e considerar dimensões culturais e sociais da aprendizagem. II. A organização dos conteúdos deve ocorrer orientada pelas condições concretas de aprendizagem dos alunos, independentemente da estrutura lógica da disciplina ensinada. III. Os métodos de investigação próprios da disciplina devem ser submetidos à mediação didática, pois o ensino de um conteúdo difere do processo de produção científica desse conhecimento. Está correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_6b24ae9f46bf",
+   "prova_id": "mpes-2026-agente-tecnico-pedagogo-tipo1",
+   "numero": 60,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "De acordo com o Estatuto da Criança e do Adolescente, o acesso ao ensino obrigatório e gratuito é direito público subjetivo, porque",
+   "alternativas": {
+    "A": "confere ao titular a possibilidade de exigir do Estado a oferta da prestação educacional, diante do descumprimento do dever público.",
+    "B": "depende de requerimento formal dos responsáveis legais, produzindo efeitos após provocação administrativa ou judicial do poder público.",
+    "C": "supera a lógica do direito objetivo, convertendo a previsão normativa geral em prerrogativa individual desvinculada da ordem jurídica que a institui.",
+    "D": "resulta de prestação positiva do poder público, cuja efetivação fica condicionada aos limites administrativos e materiais definidos pelo próprio Estado.",
+    "E": "configura expectativa do direito condicionada à deliberação do poder público, sem pretensão individual imediata, por se tratar de interesse coletivo de realização progressiva."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_adf2340b3dbd",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 1,
+   "area": "portugues",
+   "subarea": "interpretacao",
+   "area_origem": "manual",
+   "enunciado": "A valorização da dúvida se deve ao fato de que ela",
+   "alternativas": {
+    "A": "constitui o meio pelo qual se empreende uma contestação ilusória de verdades dadas como irrefutáveis.",
+    "B": "vale-se astutamente de sua fragilidade como método para poder impor algumas verdades definitivas.",
+    "C": "permite abrir um caminho para o conhecimento ao questionar verdades dadas como absolutas.",
+    "D": "contribui para a valorização de verdades pré-estabelecidas por métodos seguros de conhecimento.",
+    "E": "implica a tentativa de se chegar a um tipo de conhecimento cuja validade dispensa qualquer comprovação."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Em defesa da dúvida\n\nNuma época em que tantos parecem ter tanta certeza sobre tudo, vale a pena pensar no prestígio que a dúvida já teve. Nos diálogos de Platão, seu amigo Sócrates pulveriza a certeza absoluta de seus contendores abalando-a por meio de sucessivas perguntas, que os acabam convencendo da fragilidade de suas convicções. Séculos mais tarde, o filósofo Descartes ponderou que o maior estímulo para se instituir um método de conhecimento é considerar a presença desafiadora da dúvida, como um primeiro passo. Lendo os jornais e revistas de hoje, assistindo na TV a entrevistas de personalidades, o que não falta são especialistas infalíveis em todos os assuntos, na política, na ciência, na economia, nas artes. Todos têm receitas imediatas e seguras para a solução de todos os problemas. A hesitação, a dúvida, o tempo para reflexão são interpretados como incompetência, passividade, absenteísmo. É como se a velocidade tecnológica, que dá o ritmo aos nossos novos hábitos, também ditasse a urgência de constituirmos nossas certezas. A dúvida corresponde ao nosso direito de suspender a verdade ilusória das aparências e buscar a verdade funda daquilo que não aparece. Julgar um fato pelo que dele diz um jornal, avaliar um problema pelo ângulo estrito dos que nele estão envolvidos é submeter-se à força de valores já estabelecidos, que deixamos de investigar. A dúvida supõe a necessidade que tem a consciência de se afastar dos julgamentos já produzidos, permitindo-se, assim, o tempo necessário para o exame mais detido da matéria a ser analisada. A dúvida pode ser o primeiro passo para o caminho das afirmações que acabam sendo as mais seguras, porque mais refletidas e devidamente questionadas. (Cássio da Silveira, inédito)"
+  },
+  {
+   "id": "q_bd3ad8dfc8de",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 2,
+   "area": "portugues",
+   "subarea": "interpretacao",
+   "area_origem": "manual",
+   "enunciado": "Diferentemente da maneira pela qual Sócrates e Descartes qualificavam a dúvida, o texto nos lembra que há",
+   "alternativas": {
+    "A": "quem pulverize a certeza inabalável com que alguns afirmam seus pontos de vista, juízos e convicções.",
+    "B": "aqueles que já de saída se apresentam como especialistas infalíveis em temas da política, da ciência, das artes.",
+    "C": "aquele que se dispõe a se pronunciar sobre algum assunto depois de ter aberto várias hipóteses de abordagem.",
+    "D": "quem sempre suspenda a verdade das aparências, não se furtando a questioná-las antes de aceitá-las.",
+    "E": "quem se afaste de julgamentos definitivos para se deter sobre o que há de problemático numa matéria."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Em defesa da dúvida\n\nNuma época em que tantos parecem ter tanta certeza sobre tudo, vale a pena pensar no prestígio que a dúvida já teve. Nos diálogos de Platão, seu amigo Sócrates pulveriza a certeza absoluta de seus contendores abalando-a por meio de sucessivas perguntas, que os acabam convencendo da fragilidade de suas convicções. Séculos mais tarde, o filósofo Descartes ponderou que o maior estímulo para se instituir um método de conhecimento é considerar a presença desafiadora da dúvida, como um primeiro passo. Lendo os jornais e revistas de hoje, assistindo na TV a entrevistas de personalidades, o que não falta são especialistas infalíveis em todos os assuntos, na política, na ciência, na economia, nas artes. Todos têm receitas imediatas e seguras para a solução de todos os problemas. A hesitação, a dúvida, o tempo para reflexão são interpretados como incompetência, passividade, absenteísmo. É como se a velocidade tecnológica, que dá o ritmo aos nossos novos hábitos, também ditasse a urgência de constituirmos nossas certezas. A dúvida corresponde ao nosso direito de suspender a verdade ilusória das aparências e buscar a verdade funda daquilo que não aparece. Julgar um fato pelo que dele diz um jornal, avaliar um problema pelo ângulo estrito dos que nele estão envolvidos é submeter-se à força de valores já estabelecidos, que deixamos de investigar. A dúvida supõe a necessidade que tem a consciência de se afastar dos julgamentos já produzidos, permitindo-se, assim, o tempo necessário para o exame mais detido da matéria a ser analisada. A dúvida pode ser o primeiro passo para o caminho das afirmações que acabam sendo as mais seguras, porque mais refletidas e devidamente questionadas. (Cássio da Silveira, inédito)"
+  },
+  {
+   "id": "q_d6847f543e49",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 3,
+   "area": "portugues",
+   "subarea": "interpretacao",
+   "area_origem": "manual",
+   "enunciado": "Considere as afirmações abaixo. I. Da leitura do 1º parágrafo pode-se deduzir que o método de conhecimento no qual a dúvida exerce um papel importante passou a ser mais reconhecido e utilizado em nossos dias, em função da complexidade da época que estamos atravessando. II. No 2º parágrafo, é patente o tom irônico com que o autor do texto faz referência aos especialistas infalíveis em todos os assuntos, ironia que se ratifica no segmento Todos têm receitas imediatas e seguras para a solução de todos os problemas. III. No 3º parágrafo, todos estes três segmentos referem ações a se evitar: suspender a verdade ilusória das aparências, avaliar um problema pelo ângulo estrito dos que nele estão envolvidos e Julgar um fato pelo que dele diz um jornal. Em relação ao texto, está correto o que se afirma APENAS em",
+   "alternativas": {
+    "A": "I e II.",
+    "B": "I e III.",
+    "C": "II e III.",
+    "D": "II.",
+    "E": "III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Em defesa da dúvida\n\nNuma época em que tantos parecem ter tanta certeza sobre tudo, vale a pena pensar no prestígio que a dúvida já teve. Nos diálogos de Platão, seu amigo Sócrates pulveriza a certeza absoluta de seus contendores abalando-a por meio de sucessivas perguntas, que os acabam convencendo da fragilidade de suas convicções. Séculos mais tarde, o filósofo Descartes ponderou que o maior estímulo para se instituir um método de conhecimento é considerar a presença desafiadora da dúvida, como um primeiro passo. Lendo os jornais e revistas de hoje, assistindo na TV a entrevistas de personalidades, o que não falta são especialistas infalíveis em todos os assuntos, na política, na ciência, na economia, nas artes. Todos têm receitas imediatas e seguras para a solução de todos os problemas. A hesitação, a dúvida, o tempo para reflexão são interpretados como incompetência, passividade, absenteísmo. É como se a velocidade tecnológica, que dá o ritmo aos nossos novos hábitos, também ditasse a urgência de constituirmos nossas certezas. A dúvida corresponde ao nosso direito de suspender a verdade ilusória das aparências e buscar a verdade funda daquilo que não aparece. Julgar um fato pelo que dele diz um jornal, avaliar um problema pelo ângulo estrito dos que nele estão envolvidos é submeter-se à força de valores já estabelecidos, que deixamos de investigar. A dúvida supõe a necessidade que tem a consciência de se afastar dos julgamentos já produzidos, permitindo-se, assim, o tempo necessário para o exame mais detido da matéria a ser analisada. A dúvida pode ser o primeiro passo para o caminho das afirmações que acabam sendo as mais seguras, porque mais refletidas e devidamente questionadas. (Cássio da Silveira, inédito)"
+  },
+  {
+   "id": "q_b5b37d1b0534",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 4,
+   "area": "portugues",
+   "subarea": "interpretacao",
+   "area_origem": "manual",
+   "enunciado": "Considerando-se o contexto, traduz-se adequadamente o sentido de um segmento em:",
+   "alternativas": {
+    "A": "pulveriza a certeza absoluta (1º parágrafo) = aniquila a convicção imperiosa",
+    "B": "ditasse a urgência (2º parágrafo) = consumasse a precipitação",
+    "C": "suspender a verdade ilusória (3º parágrafo) = ir ao encontro da ilusão convincente",
+    "D": "avaliar um problema pelo ângulo estrito (3º parágrafo) = retificar uma questão aprimorando o foco",
+    "E": "o exame mais detido da matéria (3º parágrafo) = a prova mais recôndita da tese defendida"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Em defesa da dúvida\n\nNuma época em que tantos parecem ter tanta certeza sobre tudo, vale a pena pensar no prestígio que a dúvida já teve. Nos diálogos de Platão, seu amigo Sócrates pulveriza a certeza absoluta de seus contendores abalando-a por meio de sucessivas perguntas, que os acabam convencendo da fragilidade de suas convicções. Séculos mais tarde, o filósofo Descartes ponderou que o maior estímulo para se instituir um método de conhecimento é considerar a presença desafiadora da dúvida, como um primeiro passo. Lendo os jornais e revistas de hoje, assistindo na TV a entrevistas de personalidades, o que não falta são especialistas infalíveis em todos os assuntos, na política, na ciência, na economia, nas artes. Todos têm receitas imediatas e seguras para a solução de todos os problemas. A hesitação, a dúvida, o tempo para reflexão são interpretados como incompetência, passividade, absenteísmo. É como se a velocidade tecnológica, que dá o ritmo aos nossos novos hábitos, também ditasse a urgência de constituirmos nossas certezas. A dúvida corresponde ao nosso direito de suspender a verdade ilusória das aparências e buscar a verdade funda daquilo que não aparece. Julgar um fato pelo que dele diz um jornal, avaliar um problema pelo ângulo estrito dos que nele estão envolvidos é submeter-se à força de valores já estabelecidos, que deixamos de investigar. A dúvida supõe a necessidade que tem a consciência de se afastar dos julgamentos já produzidos, permitindo-se, assim, o tempo necessário para o exame mais detido da matéria a ser analisada. A dúvida pode ser o primeiro passo para o caminho das afirmações que acabam sendo as mais seguras, porque mais refletidas e devidamente questionadas. (Cássio da Silveira, inédito)"
+  },
+  {
+   "id": "q_ac78a674dd52",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 5,
+   "area": "portugues",
+   "subarea": "coesao",
+   "area_origem": "manual",
+   "enunciado": "Está clara e correta a redação deste livre comentário sobre o texto:",
+   "alternativas": {
+    "A": "Uma vez distanciados no tempo, Sócrates e Descartes são parceiros quanto a compartilharem ao mesmo prestígio que costumam atribuir ao valor da dúvida.",
+    "B": "Mesmo separados por séculos, os filósofos Sócrates e Descartes parecem acordes quanto ao valor que atribuem ao papel da dúvida na constituição do pensamento.",
+    "C": "Muito embora fossem distintos filósofos, é de se constatar que tanto Descartes quanto Sócrates alimentavam sobre as dúvidas a mesma convicção que lhes mantinha.",
+    "D": "Descartes e Sócrates, filósofos consagrados, em que pese o valor que se atribuíam às suas dúvidas, tinham estreita relação de pensamento quanto aquilo que lhes era comum.",
+    "E": "A par de serem distantes no tempo, ainda que compartilhando suas condições de filósofos, Descartes e Sócrates se identificavam por conta da dúvida que se nutriam."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Em defesa da dúvida\n\nNuma época em que tantos parecem ter tanta certeza sobre tudo, vale a pena pensar no prestígio que a dúvida já teve. Nos diálogos de Platão, seu amigo Sócrates pulveriza a certeza absoluta de seus contendores abalando-a por meio de sucessivas perguntas, que os acabam convencendo da fragilidade de suas convicções. Séculos mais tarde, o filósofo Descartes ponderou que o maior estímulo para se instituir um método de conhecimento é considerar a presença desafiadora da dúvida, como um primeiro passo. Lendo os jornais e revistas de hoje, assistindo na TV a entrevistas de personalidades, o que não falta são especialistas infalíveis em todos os assuntos, na política, na ciência, na economia, nas artes. Todos têm receitas imediatas e seguras para a solução de todos os problemas. A hesitação, a dúvida, o tempo para reflexão são interpretados como incompetência, passividade, absenteísmo. É como se a velocidade tecnológica, que dá o ritmo aos nossos novos hábitos, também ditasse a urgência de constituirmos nossas certezas. A dúvida corresponde ao nosso direito de suspender a verdade ilusória das aparências e buscar a verdade funda daquilo que não aparece. Julgar um fato pelo que dele diz um jornal, avaliar um problema pelo ângulo estrito dos que nele estão envolvidos é submeter-se à força de valores já estabelecidos, que deixamos de investigar. A dúvida supõe a necessidade que tem a consciência de se afastar dos julgamentos já produzidos, permitindo-se, assim, o tempo necessário para o exame mais detido da matéria a ser analisada. A dúvida pode ser o primeiro passo para o caminho das afirmações que acabam sendo as mais seguras, porque mais refletidas e devidamente questionadas. (Cássio da Silveira, inédito)"
+  },
+  {
+   "id": "q_f6782f6c467d",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 6,
+   "area": "portugues",
+   "subarea": "concordancia",
+   "area_origem": "manual",
+   "enunciado": "As normas de concordância verbal estão plenamente observadas na seguinte frase:",
+   "alternativas": {
+    "A": "Aos que vivem de apregoar certezas, diga-se que faria melhor duvidarem um pouco, pois a dúvida nunca faz mal ao rigor com que se ordena as ideias.",
+    "B": "Fazem-se notar nos jornais e revistas de hoje a convicção com que se manifestam as pessoas a propósito de tudo, como se jamais lhes faltassem competência para julgar o que quer que sejam.",
+    "C": "Tomam-se como presunção de incompetência as qualidades de quem hesita e reflete antes de agir, preferindo assim a dúvida à precipitação, a cautela ao açodamento.",
+    "D": "Sempre haverá aqueles que prefiram relativizar suas análises, evitando assim, com a dúvida, que se emprestem aos preconceitos o peso que eles jamais poderiam ter.",
+    "E": "Não se confunda com a dúvida saudável e metódica as indecisões permanentes de quem jamais se habilitam a percorrer o caminho que leva às decisões finais."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Em defesa da dúvida\n\nNuma época em que tantos parecem ter tanta certeza sobre tudo, vale a pena pensar no prestígio que a dúvida já teve. Nos diálogos de Platão, seu amigo Sócrates pulveriza a certeza absoluta de seus contendores abalando-a por meio de sucessivas perguntas, que os acabam convencendo da fragilidade de suas convicções. Séculos mais tarde, o filósofo Descartes ponderou que o maior estímulo para se instituir um método de conhecimento é considerar a presença desafiadora da dúvida, como um primeiro passo. Lendo os jornais e revistas de hoje, assistindo na TV a entrevistas de personalidades, o que não falta são especialistas infalíveis em todos os assuntos, na política, na ciência, na economia, nas artes. Todos têm receitas imediatas e seguras para a solução de todos os problemas. A hesitação, a dúvida, o tempo para reflexão são interpretados como incompetência, passividade, absenteísmo. É como se a velocidade tecnológica, que dá o ritmo aos nossos novos hábitos, também ditasse a urgência de constituirmos nossas certezas. A dúvida corresponde ao nosso direito de suspender a verdade ilusória das aparências e buscar a verdade funda daquilo que não aparece. Julgar um fato pelo que dele diz um jornal, avaliar um problema pelo ângulo estrito dos que nele estão envolvidos é submeter-se à força de valores já estabelecidos, que deixamos de investigar. A dúvida supõe a necessidade que tem a consciência de se afastar dos julgamentos já produzidos, permitindo-se, assim, o tempo necessário para o exame mais detido da matéria a ser analisada. A dúvida pode ser o primeiro passo para o caminho das afirmações que acabam sendo as mais seguras, porque mais refletidas e devidamente questionadas. (Cássio da Silveira, inédito)"
+  },
+  {
+   "id": "q_e26bf4f0af81",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 7,
+   "area": "portugues",
+   "subarea": "morfossintaxe",
+   "area_origem": "manual",
+   "enunciado": "Os tempos e modos verbais estão adequadamente correlacionados na completude da frase: Se lêssemos os jornais e revistas de hoje com espírito crítico apurado pela dúvida,",
+   "alternativas": {
+    "A": "muitos dos mais notórios preconceitos em que incorremos acabarão sendo evitados.",
+    "B": "evita-se a precipitação de julgamento com que estamos respondemos aos fatos.",
+    "C": "haveremos de compreender o quanto fôssemos injustos em nossas avaliações precipitadas.",
+    "D": "mais complexos acabariam por se revelar aqueles fatos que julgávamos tão cristalinos.",
+    "E": "as interpretações que vimos dando aos fatos acabarão sendo outras, mais justas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Em defesa da dúvida\n\nNuma época em que tantos parecem ter tanta certeza sobre tudo, vale a pena pensar no prestígio que a dúvida já teve. Nos diálogos de Platão, seu amigo Sócrates pulveriza a certeza absoluta de seus contendores abalando-a por meio de sucessivas perguntas, que os acabam convencendo da fragilidade de suas convicções. Séculos mais tarde, o filósofo Descartes ponderou que o maior estímulo para se instituir um método de conhecimento é considerar a presença desafiadora da dúvida, como um primeiro passo. Lendo os jornais e revistas de hoje, assistindo na TV a entrevistas de personalidades, o que não falta são especialistas infalíveis em todos os assuntos, na política, na ciência, na economia, nas artes. Todos têm receitas imediatas e seguras para a solução de todos os problemas. A hesitação, a dúvida, o tempo para reflexão são interpretados como incompetência, passividade, absenteísmo. É como se a velocidade tecnológica, que dá o ritmo aos nossos novos hábitos, também ditasse a urgência de constituirmos nossas certezas. A dúvida corresponde ao nosso direito de suspender a verdade ilusória das aparências e buscar a verdade funda daquilo que não aparece. Julgar um fato pelo que dele diz um jornal, avaliar um problema pelo ângulo estrito dos que nele estão envolvidos é submeter-se à força de valores já estabelecidos, que deixamos de investigar. A dúvida supõe a necessidade que tem a consciência de se afastar dos julgamentos já produzidos, permitindo-se, assim, o tempo necessário para o exame mais detido da matéria a ser analisada. A dúvida pode ser o primeiro passo para o caminho das afirmações que acabam sendo as mais seguras, porque mais refletidas e devidamente questionadas. (Cássio da Silveira, inédito)"
+  },
+  {
+   "id": "q_05cdfce1ee6b",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 8,
+   "area": "portugues",
+   "subarea": "morfossintaxe",
+   "area_origem": "manual",
+   "enunciado": "Admite transposição para a voz passiva a forma verbal da frase:",
+   "alternativas": {
+    "A": "Tantos parecem estar certos sobre tudo.",
+    "B": "Sócrates pulverizava as certezas de seus interlocutores.",
+    "C": "As notícias em que costumamos acreditar são muitas vezes falsas.",
+    "D": "A dúvida corresponde a um legítimo direito nosso.",
+    "E": "A suspensão os preconceitos é um dos méritos da dúvida."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Em defesa da dúvida\n\nNuma época em que tantos parecem ter tanta certeza sobre tudo, vale a pena pensar no prestígio que a dúvida já teve. Nos diálogos de Platão, seu amigo Sócrates pulveriza a certeza absoluta de seus contendores abalando-a por meio de sucessivas perguntas, que os acabam convencendo da fragilidade de suas convicções. Séculos mais tarde, o filósofo Descartes ponderou que o maior estímulo para se instituir um método de conhecimento é considerar a presença desafiadora da dúvida, como um primeiro passo. Lendo os jornais e revistas de hoje, assistindo na TV a entrevistas de personalidades, o que não falta são especialistas infalíveis em todos os assuntos, na política, na ciência, na economia, nas artes. Todos têm receitas imediatas e seguras para a solução de todos os problemas. A hesitação, a dúvida, o tempo para reflexão são interpretados como incompetência, passividade, absenteísmo. É como se a velocidade tecnológica, que dá o ritmo aos nossos novos hábitos, também ditasse a urgência de constituirmos nossas certezas. A dúvida corresponde ao nosso direito de suspender a verdade ilusória das aparências e buscar a verdade funda daquilo que não aparece. Julgar um fato pelo que dele diz um jornal, avaliar um problema pelo ângulo estrito dos que nele estão envolvidos é submeter-se à força de valores já estabelecidos, que deixamos de investigar. A dúvida supõe a necessidade que tem a consciência de se afastar dos julgamentos já produzidos, permitindo-se, assim, o tempo necessário para o exame mais detido da matéria a ser analisada. A dúvida pode ser o primeiro passo para o caminho das afirmações que acabam sendo as mais seguras, porque mais refletidas e devidamente questionadas. (Cássio da Silveira, inédito)"
+  },
+  {
+   "id": "q_e58ca901f44d",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 9,
+   "area": "portugues",
+   "subarea": "interpretacao",
+   "area_origem": "manual",
+   "enunciado": "A afirmação de que Em torno das comunidades existentes (...) cristalizaram-se e generalizaram-se atitudes emocionais poderosas (2º parágrafo) comprova-se e exemplifica-se em: I. O campo passou a ser associado a uma forma natural de vida – de paz, inocência e virtudes simples. II. À cidade associou-se a ideia de centro de realizações – de saber, de comunicações, de progresso. III. Também constelaram-se poderosas associações negativas: a cidade como lugar de barulho, mundanidade e ambição; o campo como lugar de atraso, ignorância e limitação. Atende ao enunciado o que se afirma em",
+   "alternativas": {
+    "A": "I, II e III.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, apenas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Campo e cidade\n\n“Campo” e “cidade” são palavras muito poderosas, e isso não é de estranhar, se aquilatarmos o quanto elas representam na vivência das comunidades humanas. O termo inglês country pode significar tanto “país” quanto “campo”; the country pode ser toda a sociedade ou só a parte rural. Na longa história das comunidades humanas, sempre esteve bem evidente essa ligação entre a terra da qual todos nós, direta ou indiretamente, extraímos nossa subsistência, e as realizações da sociedade humana. E uma dessas realizações é a cidade: a capital, a cidade grande, uma forma distinta de civilização. Em torno das comunidades existentes, historicamente bastante variadas, cristalizaram-se e generalizaram-se atitudes emocionais poderosas. O campo passou a ser associado a uma forma natural de vida – de paz, inocência e virtudes simples. À cidade associou-se a ideia de centro de realizações – de saber, de comunicações, de progresso. Também constelaram-se poderosas associações negativas: a cidade como lugar de barulho, mundanidade e ambição; o campo como lugar de atraso, ignorância e limitação. Além disso, em nosso próprio mundo, entre os tradicionais extremos de campo e cidade existe uma ampla gama de concentrações humanas: subúrbio, cidade dormitório, favela, complexo industrial, centro tecnológico etc. A visão que se pode ter do campo ou da cidade pode variar conforme a perspectiva pessoal. Vejam-se estes versos do poeta inglês Wordsworth, do século XIX, vindo do campo e chegando a Londres pela manhã, compostos a partir de sua primeira visão da cidade:\n\nNada há na terra de maior beldade: (...) Torres e cúpulas se elevam no ar Em luminosa e suave majestade.\n\nÉ bem verdade que se trata de uma visão da cidade antes da azáfama e do barulho do dia de trabalho; porém não há como não reconhecer esse sentimento de entusiasmo diante de um grande aglomerado de metas e destinos humanos. (Adaptado de: WILLIAMS, Raymond. O campo e a cidade. Trad. Paulo Henriques Britto. São Paulo: Companhia das Letras, 2011, p. 11)"
+  },
+  {
+   "id": "q_d973f75e3d25",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 10,
+   "area": "portugues",
+   "subarea": "interpretacao",
+   "area_origem": "manual",
+   "enunciado": "Ao comparar a vida das comunidades humanas no campo e na cidade, o autor nos mostra que essas duas formas",
+   "alternativas": {
+    "A": "se opõem definitivamente, uma vez que se associam a cada uma delas valores contrários estabilizados e permanentes.",
+    "B": "se complementam na história da humanidade, dado que se alternam no cumprimento das mesmas funções.",
+    "C": "sofrem fortes associações negativas, por conta da crítica que se faz contra o que há de destrutivo no progresso.",
+    "D": "apresentam apenas vantagens para quem opta por um cotidiano marcado pela ambição e pelo dinamismo.",
+    "E": "se avaliam de modo relativo, uma vez que se pode associar a cada uma delas qualidades positivas e negativas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Campo e cidade\n\n“Campo” e “cidade” são palavras muito poderosas, e isso não é de estranhar, se aquilatarmos o quanto elas representam na vivência das comunidades humanas. O termo inglês country pode significar tanto “país” quanto “campo”; the country pode ser toda a sociedade ou só a parte rural. Na longa história das comunidades humanas, sempre esteve bem evidente essa ligação entre a terra da qual todos nós, direta ou indiretamente, extraímos nossa subsistência, e as realizações da sociedade humana. E uma dessas realizações é a cidade: a capital, a cidade grande, uma forma distinta de civilização. Em torno das comunidades existentes, historicamente bastante variadas, cristalizaram-se e generalizaram-se atitudes emocionais poderosas. O campo passou a ser associado a uma forma natural de vida – de paz, inocência e virtudes simples. À cidade associou-se a ideia de centro de realizações – de saber, de comunicações, de progresso. Também constelaram-se poderosas associações negativas: a cidade como lugar de barulho, mundanidade e ambição; o campo como lugar de atraso, ignorância e limitação. Além disso, em nosso próprio mundo, entre os tradicionais extremos de campo e cidade existe uma ampla gama de concentrações humanas: subúrbio, cidade dormitório, favela, complexo industrial, centro tecnológico etc. A visão que se pode ter do campo ou da cidade pode variar conforme a perspectiva pessoal. Vejam-se estes versos do poeta inglês Wordsworth, do século XIX, vindo do campo e chegando a Londres pela manhã, compostos a partir de sua primeira visão da cidade:\n\nNada há na terra de maior beldade: (...) Torres e cúpulas se elevam no ar Em luminosa e suave majestade.\n\nÉ bem verdade que se trata de uma visão da cidade antes da azáfama e do barulho do dia de trabalho; porém não há como não reconhecer esse sentimento de entusiasmo diante de um grande aglomerado de metas e destinos humanos. (Adaptado de: WILLIAMS, Raymond. O campo e a cidade. Trad. Paulo Henriques Britto. São Paulo: Companhia das Letras, 2011, p. 11)"
+  },
+  {
+   "id": "q_23f6a7d76d85",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 11,
+   "area": "portugues",
+   "subarea": "interpretacao",
+   "area_origem": "manual",
+   "enunciado": "A citação dos versos do poeta Wordsworth e o comentário que a ela se segue reforçam o que se afirma em",
+   "alternativas": {
+    "A": "O campo passou a ser associado a uma forma natural de vida, sobretudo quando se pensa no que há de atropelo na vida que se leva nas grandes cidades.",
+    "B": "the country pode ser toda a sociedade ou só a parte rural, já que é essa a sensação confusa vivida pelo poeta à porta da grande cidade.",
+    "C": "existe uma ampla gama de concentrações humanas, tal como pode constatar aquele que chega do campo e se depara com o gigantismo de uma capital.",
+    "D": "a cidade como lugar de barulho, mundanidade e ambição, ao mesmo tempo em que se reconhecem nela a azáfama e as agitações que a tantos deprimem.",
+    "E": "A visão (...) da cidade pode variar conforme a perspectiva pessoal, sendo possível ver nas edificações urbanas uma alta e incomparável beleza."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Campo e cidade\n\n“Campo” e “cidade” são palavras muito poderosas, e isso não é de estranhar, se aquilatarmos o quanto elas representam na vivência das comunidades humanas. O termo inglês country pode significar tanto “país” quanto “campo”; the country pode ser toda a sociedade ou só a parte rural. Na longa história das comunidades humanas, sempre esteve bem evidente essa ligação entre a terra da qual todos nós, direta ou indiretamente, extraímos nossa subsistência, e as realizações da sociedade humana. E uma dessas realizações é a cidade: a capital, a cidade grande, uma forma distinta de civilização. Em torno das comunidades existentes, historicamente bastante variadas, cristalizaram-se e generalizaram-se atitudes emocionais poderosas. O campo passou a ser associado a uma forma natural de vida – de paz, inocência e virtudes simples. À cidade associou-se a ideia de centro de realizações – de saber, de comunicações, de progresso. Também constelaram-se poderosas associações negativas: a cidade como lugar de barulho, mundanidade e ambição; o campo como lugar de atraso, ignorância e limitação. Além disso, em nosso próprio mundo, entre os tradicionais extremos de campo e cidade existe uma ampla gama de concentrações humanas: subúrbio, cidade dormitório, favela, complexo industrial, centro tecnológico etc. A visão que se pode ter do campo ou da cidade pode variar conforme a perspectiva pessoal. Vejam-se estes versos do poeta inglês Wordsworth, do século XIX, vindo do campo e chegando a Londres pela manhã, compostos a partir de sua primeira visão da cidade:\n\nNada há na terra de maior beldade: (...) Torres e cúpulas se elevam no ar Em luminosa e suave majestade.\n\nÉ bem verdade que se trata de uma visão da cidade antes da azáfama e do barulho do dia de trabalho; porém não há como não reconhecer esse sentimento de entusiasmo diante de um grande aglomerado de metas e destinos humanos. (Adaptado de: WILLIAMS, Raymond. O campo e a cidade. Trad. Paulo Henriques Britto. São Paulo: Companhia das Letras, 2011, p. 11)"
+  },
+  {
+   "id": "q_dcac5b157570",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 12,
+   "area": "portugues",
+   "subarea": "coesao",
+   "area_origem": "manual",
+   "enunciado": "Sem prejuízo para o sentido da frase, o elemento destacado entre « » pode ser substituído pelo que está entre parênteses em:",
+   "alternativas": {
+    "A": "isso não é de estranhar, «se» aquilatarmos o quanto elas representam na vivência das comunidades humanas (ainda que relativizemos)",
+    "B": "«À cidade associou-se» a ideia de centro de realizações (Se acobertou na cidade)",
+    "C": "A visão (...) pode variar «conforme a perspectiva» pessoal (não obstante o ponto de vista)",
+    "D": "«É bem verdade que se trata» de uma visão da cidade antes da azáfama (Está patente que se fala)",
+    "E": "«porém não há como não reconhecer» esse sentimento de entusiasmo (ainda que não se constate)"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Campo e cidade\n\n“Campo” e “cidade” são palavras muito poderosas, e isso não é de estranhar, se aquilatarmos o quanto elas representam na vivência das comunidades humanas. O termo inglês country pode significar tanto “país” quanto “campo”; the country pode ser toda a sociedade ou só a parte rural. Na longa história das comunidades humanas, sempre esteve bem evidente essa ligação entre a terra da qual todos nós, direta ou indiretamente, extraímos nossa subsistência, e as realizações da sociedade humana. E uma dessas realizações é a cidade: a capital, a cidade grande, uma forma distinta de civilização. Em torno das comunidades existentes, historicamente bastante variadas, cristalizaram-se e generalizaram-se atitudes emocionais poderosas. O campo passou a ser associado a uma forma natural de vida – de paz, inocência e virtudes simples. À cidade associou-se a ideia de centro de realizações – de saber, de comunicações, de progresso. Também constelaram-se poderosas associações negativas: a cidade como lugar de barulho, mundanidade e ambição; o campo como lugar de atraso, ignorância e limitação. Além disso, em nosso próprio mundo, entre os tradicionais extremos de campo e cidade existe uma ampla gama de concentrações humanas: subúrbio, cidade dormitório, favela, complexo industrial, centro tecnológico etc. A visão que se pode ter do campo ou da cidade pode variar conforme a perspectiva pessoal. Vejam-se estes versos do poeta inglês Wordsworth, do século XIX, vindo do campo e chegando a Londres pela manhã, compostos a partir de sua primeira visão da cidade:\n\nNada há na terra de maior beldade: (...) Torres e cúpulas se elevam no ar Em luminosa e suave majestade.\n\nÉ bem verdade que se trata de uma visão da cidade antes da azáfama e do barulho do dia de trabalho; porém não há como não reconhecer esse sentimento de entusiasmo diante de um grande aglomerado de metas e destinos humanos. (Adaptado de: WILLIAMS, Raymond. O campo e a cidade. Trad. Paulo Henriques Britto. São Paulo: Companhia das Letras, 2011, p. 11)"
+  },
+  {
+   "id": "q_e174b054fa45",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 13,
+   "area": "portugues",
+   "subarea": "concordancia",
+   "area_origem": "manual",
+   "enunciado": "Ao flexionar-se, o verbo indicado entre parênteses deve concordar com o elemento destacado entre « » na seguinte frase:",
+   "alternativas": {
+    "A": "Não (ser) de estranhar que haja tantas «opiniões» contraditórias acerca da vida na cidade ou no campo.",
+    "B": "É difícil evitar que se (constelar), em torno da cidade, muitas «associações» negativas.",
+    "C": "Em nossa «época» se (cristalizar) juízos mais favoráveis à vida no campo do que à da cidade.",
+    "D": "Não (propiciar) uma «visão» harmônica da cidade os vários ritmos impostos pelo progresso.",
+    "E": "(Ressaltar) nos «versos» do poeta Wordsworth sua admiração pelos ícones arquitetônicos de Londres."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Campo e cidade\n\n“Campo” e “cidade” são palavras muito poderosas, e isso não é de estranhar, se aquilatarmos o quanto elas representam na vivência das comunidades humanas. O termo inglês country pode significar tanto “país” quanto “campo”; the country pode ser toda a sociedade ou só a parte rural. Na longa história das comunidades humanas, sempre esteve bem evidente essa ligação entre a terra da qual todos nós, direta ou indiretamente, extraímos nossa subsistência, e as realizações da sociedade humana. E uma dessas realizações é a cidade: a capital, a cidade grande, uma forma distinta de civilização. Em torno das comunidades existentes, historicamente bastante variadas, cristalizaram-se e generalizaram-se atitudes emocionais poderosas. O campo passou a ser associado a uma forma natural de vida – de paz, inocência e virtudes simples. À cidade associou-se a ideia de centro de realizações – de saber, de comunicações, de progresso. Também constelaram-se poderosas associações negativas: a cidade como lugar de barulho, mundanidade e ambição; o campo como lugar de atraso, ignorância e limitação. Além disso, em nosso próprio mundo, entre os tradicionais extremos de campo e cidade existe uma ampla gama de concentrações humanas: subúrbio, cidade dormitório, favela, complexo industrial, centro tecnológico etc. A visão que se pode ter do campo ou da cidade pode variar conforme a perspectiva pessoal. Vejam-se estes versos do poeta inglês Wordsworth, do século XIX, vindo do campo e chegando a Londres pela manhã, compostos a partir de sua primeira visão da cidade:\n\nNada há na terra de maior beldade: (...) Torres e cúpulas se elevam no ar Em luminosa e suave majestade.\n\nÉ bem verdade que se trata de uma visão da cidade antes da azáfama e do barulho do dia de trabalho; porém não há como não reconhecer esse sentimento de entusiasmo diante de um grande aglomerado de metas e destinos humanos. (Adaptado de: WILLIAMS, Raymond. O campo e a cidade. Trad. Paulo Henriques Britto. São Paulo: Companhia das Letras, 2011, p. 11)"
+  },
+  {
+   "id": "q_9585b15e639d",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 14,
+   "area": "portugues",
+   "subarea": "pontuacao",
+   "area_origem": "manual",
+   "enunciado": "Considere as construções abaixo. I. Ele pesquisa o transporte público nas grandes cidades, onde convivem meios obsoletos e avançados. II. A preferência pela vida no campo tende a diminuir, em função das ofertas de trabalho que há na cidade. III. Num passado recente, ninguém imaginaria que confortos da cidade viessem a se oferecer na vida do campo. A exclusão da vírgula altera o sentido do que se enuncia APENAS em",
+   "alternativas": {
+    "A": "I.",
+    "B": "II.",
+    "C": "III.",
+    "D": "I e III.",
+    "E": "II e III."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Campo e cidade\n\n“Campo” e “cidade” são palavras muito poderosas, e isso não é de estranhar, se aquilatarmos o quanto elas representam na vivência das comunidades humanas. O termo inglês country pode significar tanto “país” quanto “campo”; the country pode ser toda a sociedade ou só a parte rural. Na longa história das comunidades humanas, sempre esteve bem evidente essa ligação entre a terra da qual todos nós, direta ou indiretamente, extraímos nossa subsistência, e as realizações da sociedade humana. E uma dessas realizações é a cidade: a capital, a cidade grande, uma forma distinta de civilização. Em torno das comunidades existentes, historicamente bastante variadas, cristalizaram-se e generalizaram-se atitudes emocionais poderosas. O campo passou a ser associado a uma forma natural de vida – de paz, inocência e virtudes simples. À cidade associou-se a ideia de centro de realizações – de saber, de comunicações, de progresso. Também constelaram-se poderosas associações negativas: a cidade como lugar de barulho, mundanidade e ambição; o campo como lugar de atraso, ignorância e limitação. Além disso, em nosso próprio mundo, entre os tradicionais extremos de campo e cidade existe uma ampla gama de concentrações humanas: subúrbio, cidade dormitório, favela, complexo industrial, centro tecnológico etc. A visão que se pode ter do campo ou da cidade pode variar conforme a perspectiva pessoal. Vejam-se estes versos do poeta inglês Wordsworth, do século XIX, vindo do campo e chegando a Londres pela manhã, compostos a partir de sua primeira visão da cidade:\n\nNada há na terra de maior beldade: (...) Torres e cúpulas se elevam no ar Em luminosa e suave majestade.\n\nÉ bem verdade que se trata de uma visão da cidade antes da azáfama e do barulho do dia de trabalho; porém não há como não reconhecer esse sentimento de entusiasmo diante de um grande aglomerado de metas e destinos humanos. (Adaptado de: WILLIAMS, Raymond. O campo e a cidade. Trad. Paulo Henriques Britto. São Paulo: Companhia das Letras, 2011, p. 11)"
+  },
+  {
+   "id": "q_0b6b556036d5",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 15,
+   "area": "portugues",
+   "subarea": "morfossintaxe",
+   "area_origem": "manual",
+   "enunciado": "Ambos os termos destacados entre « » são exemplos de uma mesma função sintática na frase:",
+   "alternativas": {
+    "A": "“Campo” e “cidade” são «palavras» «muito» poderosas.",
+    "B": "O «termo» inglês country pode significar tanto “«país»” quanto “campo”.",
+    "C": "uma dessas «realizações» é a «cidade».",
+    "D": "O «campo» passou a ser associado a uma forma natural «de vida».",
+    "E": "entre os «tradicionais» extremos de campo e cidade existe uma «ampla» gama de concentrações humanas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Campo e cidade\n\n“Campo” e “cidade” são palavras muito poderosas, e isso não é de estranhar, se aquilatarmos o quanto elas representam na vivência das comunidades humanas. O termo inglês country pode significar tanto “país” quanto “campo”; the country pode ser toda a sociedade ou só a parte rural. Na longa história das comunidades humanas, sempre esteve bem evidente essa ligação entre a terra da qual todos nós, direta ou indiretamente, extraímos nossa subsistência, e as realizações da sociedade humana. E uma dessas realizações é a cidade: a capital, a cidade grande, uma forma distinta de civilização. Em torno das comunidades existentes, historicamente bastante variadas, cristalizaram-se e generalizaram-se atitudes emocionais poderosas. O campo passou a ser associado a uma forma natural de vida – de paz, inocência e virtudes simples. À cidade associou-se a ideia de centro de realizações – de saber, de comunicações, de progresso. Também constelaram-se poderosas associações negativas: a cidade como lugar de barulho, mundanidade e ambição; o campo como lugar de atraso, ignorância e limitação. Além disso, em nosso próprio mundo, entre os tradicionais extremos de campo e cidade existe uma ampla gama de concentrações humanas: subúrbio, cidade dormitório, favela, complexo industrial, centro tecnológico etc. A visão que se pode ter do campo ou da cidade pode variar conforme a perspectiva pessoal. Vejam-se estes versos do poeta inglês Wordsworth, do século XIX, vindo do campo e chegando a Londres pela manhã, compostos a partir de sua primeira visão da cidade:\n\nNada há na terra de maior beldade: (...) Torres e cúpulas se elevam no ar Em luminosa e suave majestade.\n\nÉ bem verdade que se trata de uma visão da cidade antes da azáfama e do barulho do dia de trabalho; porém não há como não reconhecer esse sentimento de entusiasmo diante de um grande aglomerado de metas e destinos humanos. (Adaptado de: WILLIAMS, Raymond. O campo e a cidade. Trad. Paulo Henriques Britto. São Paulo: Companhia das Letras, 2011, p. 11)"
+  },
+  {
+   "id": "q_24c242504bdf",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 16,
+   "area": "portugues",
+   "subarea": "interpretacao",
+   "area_origem": "manual",
+   "enunciado": "Voltaire não hesita, ao considerar o grau de civilização em que encontra sua época, em",
+   "alternativas": {
+    "A": "suprimir quaisquer preconceitos contra as classes populares, notadamente as mais laboriosas.",
+    "B": "enaltecer a aristocracia, escudado tão somente no argumento de que a nobreza está no sangue.",
+    "C": "manifestar seu desprezo pelos que julga néscios, responsabilizados pela prática e expansão da barbárie.",
+    "D": "atribuir aos clérigos e fanáticos religiosos a responsabilidade pelo atraso nas letras e no pensamento.",
+    "E": "declarar sua admiração pelos campesinos que se conservam humildes e honestos a despeito de sua classe."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Barbárie e civilização\n\nEm 1777, o ferino filósofo francês Voltaire escreveu: “O mundo começa a civilizar-se um pouco; mas que ferrugem espessa, que noite grosseira, que barbárie dominam ainda certas províncias, sobretudo entre os probos agricultores tão louvados em elegias e éclogas, entre lavradores inocentes e vigários de aldeia, que por um escudo arrastariam os irmãos para a prisão e vos apedrejariam se duas velhas, vendo-vos passar, exclamassem: herege! O mundo está melhorando um pouco; sim, o mundo pensante, mas o mundo bruto será ainda por muito tempo um composto de animais, e a canalha será sempre de cem para um. É para ela que tantos homens, mesmo com desdém, mostram compostura e dissimulam; é a ela que todos querem agradar; é dela que todos querem arrancar vivas; é para ela que se realizam cerimônias pomposas; é só para ela, enfim, que se faz do suplício de um infeliz um grande e soberbo espetáculo” (O preço da justiça. São Paulo: Martins Fontes, 2001, p. 29-30)"
+  },
+  {
+   "id": "q_a73bcc692fd7",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 17,
+   "area": "portugues",
+   "subarea": "interpretacao",
+   "area_origem": "manual",
+   "enunciado": "Voltaire associa a quem se manifesta pela acusação de herege e pela saudação dos vivas",
+   "alternativas": {
+    "A": "o direito à manifestação pública, desde que interpretada como insensata ou injusta.",
+    "B": "a motivação irrefletida dos grosseiros que acatam a acusação leviana e aplaudem a barbárie.",
+    "C": "o entusiasmo das massas, quando inflamadas pela fé ou pela opinião de quem difunde a cultura erudita.",
+    "D": "a facilidade com que mesmo as criaturas pensantes incorrem no vício de seguir a opinião alheia.",
+    "E": "a vantagem que leva sobre as demais criaturas, ao fazer valer a virtude de seu descortino crítico."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Barbárie e civilização\n\nEm 1777, o ferino filósofo francês Voltaire escreveu: “O mundo começa a civilizar-se um pouco; mas que ferrugem espessa, que noite grosseira, que barbárie dominam ainda certas províncias, sobretudo entre os probos agricultores tão louvados em elegias e éclogas, entre lavradores inocentes e vigários de aldeia, que por um escudo arrastariam os irmãos para a prisão e vos apedrejariam se duas velhas, vendo-vos passar, exclamassem: herege! O mundo está melhorando um pouco; sim, o mundo pensante, mas o mundo bruto será ainda por muito tempo um composto de animais, e a canalha será sempre de cem para um. É para ela que tantos homens, mesmo com desdém, mostram compostura e dissimulam; é a ela que todos querem agradar; é dela que todos querem arrancar vivas; é para ela que se realizam cerimônias pomposas; é só para ela, enfim, que se faz do suplício de um infeliz um grande e soberbo espetáculo” (O preço da justiça. São Paulo: Martins Fontes, 2001, p. 29-30)"
+  },
+  {
+   "id": "q_ac5480ace790",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 18,
+   "area": "portugues",
+   "subarea": "interpretacao",
+   "area_origem": "manual",
+   "enunciado": "Considere as afirmações abaixo. I. Nas expressões probos agricultores e lavradores inocentes, os qualificativos devem ser entendidos, em função do contexto, como manifestações da ironia de Voltaire. II. Voltaire acusa o idealismo de poetas que louvam em suas éclogas ou elegias criaturas que de fato ele reconhece como bárbaros ou grosseiros. III. Ao se valer da expressão suplício de um infeliz, Voltaire está se referindo às provações que sofre um homem culto diante das manifestações de barbárie. Em relação ao texto, está correto o que se afirma APENAS em",
+   "alternativas": {
+    "A": "I.",
+    "B": "II.",
+    "C": "III.",
+    "D": "I e II.",
+    "E": "II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Barbárie e civilização\n\nEm 1777, o ferino filósofo francês Voltaire escreveu: “O mundo começa a civilizar-se um pouco; mas que ferrugem espessa, que noite grosseira, que barbárie dominam ainda certas províncias, sobretudo entre os probos agricultores tão louvados em elegias e éclogas, entre lavradores inocentes e vigários de aldeia, que por um escudo arrastariam os irmãos para a prisão e vos apedrejariam se duas velhas, vendo-vos passar, exclamassem: herege! O mundo está melhorando um pouco; sim, o mundo pensante, mas o mundo bruto será ainda por muito tempo um composto de animais, e a canalha será sempre de cem para um. É para ela que tantos homens, mesmo com desdém, mostram compostura e dissimulam; é a ela que todos querem agradar; é dela que todos querem arrancar vivas; é para ela que se realizam cerimônias pomposas; é só para ela, enfim, que se faz do suplício de um infeliz um grande e soberbo espetáculo” (O preço da justiça. São Paulo: Martins Fontes, 2001, p. 29-30)"
+  },
+  {
+   "id": "q_ed89e4758b6e",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 19,
+   "area": "portugues",
+   "subarea": "coesao",
+   "area_origem": "manual",
+   "enunciado": "Está plenamente clara e correta a redação da seguinte frase:",
+   "alternativas": {
+    "A": "Voltaire não hesita em quantificar a preponderância dos homens grosseiros sobre os pensantes, ao se valer da expressão a canalha será sempre de cem para um.",
+    "B": "Ao se pautar na expressão a canalha será sempre de cem para um, cujo sentido óbvio é o de apontar a supremacia desta sobre os demais.",
+    "C": "A expressão a canalha será sempre de cem para um refere-se ao quanto Voltaire imagina de que os incultos são muito mais voluntariosos que os outros pensantes.",
+    "D": "Para não deixar dúvida em matéria de proporção, quem são os pensantes, Voltaire afirma que estes se reduzem a um por cada cem dos demais.",
+    "E": "Para cada cem pessoas grosseiras, propõe Voltaire que apenas uma é mais pensante, atestando-se assim a hegemônica atuação de uns poucos sobre todos os demais."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Barbárie e civilização\n\nEm 1777, o ferino filósofo francês Voltaire escreveu: “O mundo começa a civilizar-se um pouco; mas que ferrugem espessa, que noite grosseira, que barbárie dominam ainda certas províncias, sobretudo entre os probos agricultores tão louvados em elegias e éclogas, entre lavradores inocentes e vigários de aldeia, que por um escudo arrastariam os irmãos para a prisão e vos apedrejariam se duas velhas, vendo-vos passar, exclamassem: herege! O mundo está melhorando um pouco; sim, o mundo pensante, mas o mundo bruto será ainda por muito tempo um composto de animais, e a canalha será sempre de cem para um. É para ela que tantos homens, mesmo com desdém, mostram compostura e dissimulam; é a ela que todos querem agradar; é dela que todos querem arrancar vivas; é para ela que se realizam cerimônias pomposas; é só para ela, enfim, que se faz do suplício de um infeliz um grande e soberbo espetáculo” (O preço da justiça. São Paulo: Martins Fontes, 2001, p. 29-30)"
+  },
+  {
+   "id": "q_1860c41d404e",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 20,
+   "area": "portugues",
+   "subarea": "interpretacao",
+   "area_origem": "manual",
+   "enunciado": "Estão adequadas ambas as construções pronominais indicadas entre parênteses, como alternativas válidas, no contexto, para as expressões destacadas entre « » em:",
+   "alternativas": {
+    "A": "Voltaire «atribui aos grosseiros» (atribui-lhes) a responsabilidade por «aplaudirem a barbárie» (lhe aplaudirem).",
+    "B": "As velhas «acusam a vítima» (acusam-lhe) de herege e os bárbaros «seguem as velhas» (seguem-nas) em seu preconceito.",
+    "C": "Os poetas idealistas «louvam os campesinos» (lhes louvam), «ignorando os defeitos deles» (ignorando-lhes os defeitos).",
+    "D": "Muitos homens querem «agradar as massas» (as agradar), não hesitando em «cortejar as mesmas» (cortejar-lhes).",
+    "E": "Para que «aprimoremos a civilização» (a aprimoremos), é preciso «prestigiar os pensantes» (prestigiá-los)."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Barbárie e civilização\n\nEm 1777, o ferino filósofo francês Voltaire escreveu: “O mundo começa a civilizar-se um pouco; mas que ferrugem espessa, que noite grosseira, que barbárie dominam ainda certas províncias, sobretudo entre os probos agricultores tão louvados em elegias e éclogas, entre lavradores inocentes e vigários de aldeia, que por um escudo arrastariam os irmãos para a prisão e vos apedrejariam se duas velhas, vendo-vos passar, exclamassem: herege! O mundo está melhorando um pouco; sim, o mundo pensante, mas o mundo bruto será ainda por muito tempo um composto de animais, e a canalha será sempre de cem para um. É para ela que tantos homens, mesmo com desdém, mostram compostura e dissimulam; é a ela que todos querem agradar; é dela que todos querem arrancar vivas; é para ela que se realizam cerimônias pomposas; é só para ela, enfim, que se faz do suplício de um infeliz um grande e soberbo espetáculo” (O preço da justiça. São Paulo: Martins Fontes, 2001, p. 29-30)"
+  },
+  {
+   "id": "q_17fea6e755b1",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 21,
+   "area": "informatica",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Um usuário do editor de texto Microsoft Word 2007 acionou a opção de imprimir um documento, sendo que a janela que se abre em decorrência dessa ação oferece algumas opções de Intervalo de Páginas a serem impressas. Duas dessas opções são",
+   "alternativas": {
+    "A": "Arquivo e Lista.",
+    "B": "Página atual e Seleção.",
+    "C": "Pasta e Estilo.",
+    "D": "Manual e Comentários.",
+    "E": "Página Simples e Automático."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_32b9fd82c21f",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 22,
+   "area": "informatica",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "No editor de texto Microsoft Word 2007, um usuário selecionou certo texto (T1) e aplicou a formatação Negrito. Logo em seguida, selecionou outro texto (T2) sem qualquer formatação e digitou a tecla F4. O resultado dessa ação será:",
+   "alternativas": {
+    "A": "O texto T2 será excluído do documento.",
+    "B": "O texto T2 será duplicado.",
+    "C": "O parágrafo onde T2 se localiza assumirá o estilo Normal.",
+    "D": "O texto T2 assumirá a formatação Negrito.",
+    "E": "O parágrafo onde T2 se localiza terá seu nível de recuo aumentado."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_bf4ecc4f13c5",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 23,
+   "area": "informatica",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Paulo, um usuário do Microsoft Excel 2007 necessita alterar o modo de exibição de sua planilha. Para isso, o Excel 2007 tem 3 modos de exibição pré-formatados. Dois desses modos são",
+   "alternativas": {
+    "A": "Normal e Layout de Página.",
+    "B": "Simples e Visualizar Quebras de Página.",
+    "C": "Básico e Impressão Rápida.",
+    "D": "Principal e Impressão Simples.",
+    "E": "Temporário e Visualização Completa."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_683bf72600c9",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 24,
+   "area": "informatica",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Ana precisa fazer algumas operações com caracteres e números em sua planilha do Microsoft Excel 2007. Para tanto, inseriu as duas funções a seguir, em duas células distintas: =DIREITA(“canetas”;4) e =ESQUERDA(“celular”;3) O resultado obtido por Ana para essas duas funções será, respectivamente,",
+   "alternativas": {
+    "A": "4e3",
+    "B": "***etas e cel****",
+    "C": "3 e 4.",
+    "D": "can e celu.",
+    "E": "etas e cel."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_88a616a78234",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 25,
+   "area": "informatica",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Um usuário do Microsoft Excel 2007 deseja imprimir uma planilha, repetindo algumas linhas da planilha na parte superior e algumas colunas dessa mesma planilha à esquerda do texto impresso. Se o objetivo for repetir as colunas A e B e as linhas 1, 2 e 3, a forma correta de se representar tal especificação é",
+   "alternativas": {
+    "A": "&A-&B e &1-&3",
+    "B": "%A/%B e %1/%3",
+    "C": "#A*#B e #1*#3",
+    "D": "@A>@B e @1>@3",
+    "E": "$A:$B e $1:$3"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_528ffec4246d",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 26,
+   "area": "informatica",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Carlos Alberto precisa publicar alguns vídeos no YouTube. Ele sabe, que alguns dos formatos de arquivo de vídeo compatíveis com YouTube são os que possuem extensões",
+   "alternativas": {
+    "A": "WMV, CDR, FLV e MOV.",
+    "B": "MOV, WMV, FLV e AVI.",
+    "C": "CDR, JPEG, MPEG e WMA.",
+    "D": "AVI, JPEG, JPG e MOV.",
+    "E": "WMA, MP3, MPEG e MOV."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_471a985d66af",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 27,
+   "area": "informatica",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Alguns spammers (agentes que enviam spam) enviam mensagens fraudulentas que tentam fazer com que você compartilhe informações pessoais, como senhas ou números de cartões de crédito. O Gmail, por exemplo, além de mover essas mensagens para a caixa SPAM, informa o que você precisa saber: “Os criadores de spams conseguem enviar mensagens que parecem ser de uma pessoa ou empresa que você conhece. Eles conseguem até invadir contas de e-mail e enviar mensagens delas. Portanto, tenha cuidado com essas mensagens, mesmo se você conhecer o remetente”. Essa prática chama-se phishing. Além do referido cuidado, outra recomendação do Gmail é que você",
+   "alternativas": {
+    "A": "evite clicar em links nessas mensagens e que não as responda.",
+    "B": "responda ao remetente, com cuidado, informando o fato a ele.",
+    "C": "envie a mensagem a vários amigos e veja o que eles pensam a respeito.",
+    "D": "clique nos eventuais links que estão no corpo da mensagem para ver se realmente é um phishing.",
+    "E": "envie a mensagem a um outro endereço de seu e-mail e faça lá os testes de leitura e cliques nos links."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_bd876fa0f679",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 28,
+   "area": "informatica",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Albertina notou que o seu computador passava por certa degradação e, aparentemente, estava esquentando além da temperatura regular. Alguns amigos disseram a ela que tal comportamento poderia comprometer o processador. Aconselharam-na a avaliar o dispositivo que, em conjunto com o dissipador de temperatura, evita o superaquecimento do processador, para ver se estava funcionando adequadamente. Corretamente, ela procedeu à verificação e manutenção",
+   "alternativas": {
+    "A": "da fonte.",
+    "B": "da bateria.",
+    "C": "do chipset.",
+    "D": "do cooler.",
+    "E": "do clock."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_cc72b649aa69",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 29,
+   "area": "informatica",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Para fazer um backup seguro de seus arquivos um internauta usou um serviço da Google que se baseia no conceito de computação em nuvem, pois poderá armazenar arquivos através deste serviço e acessá-los a partir de qualquer computador ou outros dispositivos compatíveis, desde que ligados à internet, com toda garantia de guarda dos dados, segurança e sigilo, por contrato de uso. Além disso, tal serviço disponibiliza vários aplicativos via on-line, sem que esses programas estejam instalados no computador da pessoa que os utiliza. Trata-se do Google",
+   "alternativas": {
+    "A": "Blogger.",
+    "B": "Chrome.",
+    "C": "Backup.",
+    "D": "Schedule.",
+    "E": "Drive."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_895f5c880d8a",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 30,
+   "area": "informatica",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "No Windows 7, uma das formas de saber o tamanho de um arquivo ou pasta é clicar sobre o nome deles com o botão direito do mouse (padrão) e, na janela apresentada, escolher",
+   "alternativas": {
+    "A": "Tamanho.",
+    "B": "Propriedades.",
+    "C": "Editar.",
+    "D": "Conteúdo.",
+    "E": "Detalhes."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_3398d41634e3",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 31,
+   "area": "juridicos_institucionais",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Verônica, funcionária da Defensoria Pública do Estado que tem a posse de um telefone celular de propriedade da Defensoria Pública, pelo qual é responsável, em determinado dia de trabalho ao sair para almoçar esqueceu este telefone em cima de sua mesa de trabalho. Vagner, seu colega de trabalho na mesma função, nota o descuido e subtrai o aparelho celular. Nesta situação hipotética, diante do Código Penal brasileiro é correto afirmar que Verônica",
+   "alternativas": {
+    "A": "e Vagner cometeram crime de peculato, se sujeitando às mesmas penalidades, pois ambos concorreram para o crime.",
+    "B": "cometeu o crime de peculato mediante erro de outrem enquanto Vagner cometeu o crime de peculato doloso.",
+    "C": "não cometeu nenhum crime e Vagner cometeu o crime de peculato, pois se apropriou de bem móvel público de que tem a posse em razão do cargo em proveito próprio ou alheio.",
+    "D": "não cometeu nenhum crime e Vagner cometeu o crime de peculato culposo.",
+    "E": "cometeu o crime de peculato culposo e Vagner cometeu o crime de peculato, pois ele não estava em posse do bem, mas mesmo assim o subtraiu, em proveito próprio ou alheio, valendo-se de facilidade que lhe proporciona a qualidade de funcionário."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_4c09672aa006",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 32,
+   "area": "juridicos_institucionais",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Marcelo, funcionário público da Defensoria Pública, é responsável por organizar a fila de atendimento ao público. Ao encontrar seu amigo Pedro, que pretende ser atendido na Defensoria, diz que pode fazer com que ele seja o primeiro a ser atendido, embora Pedro não tenha chegado primeiro e sequer tenha algum motivo justo para isso. Pedro se interessa, mas Marcelo solicita cem reais em dinheiro para fazer isso e afirma que, se Pedro não quiser pagar, não tem problema, apenas terá que aguardar seu lugar correto na fila. Nesta situação, Marcelo",
+   "alternativas": {
+    "A": "cometeu o crime de corrupção passiva por ter solicitado para si vantagem indevida em razão de sua função.",
+    "B": "cometeu o crime de concussão por ter exigido para si vantagem indevida em razão de sua função.",
+    "C": "cometeu o crime prevaricação, pois beneficiou terceiro por ser seu amigo.",
+    "D": "não cometeu nenhum crime, pois seu amigo não se manifestou quanto a aceitação no ato de pagar o valor para ajuda de custo.",
+    "E": "cometeu o crime de advocacia administrativa pois patrocinou diretamente interesse privado perante a Administração pública valendo-se da qualidade de funcionário."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_1483cf8667f4",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 33,
+   "area": "juridicos_institucionais",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Considere as seguintes condutas: I. Facilitar a revelação de fato que tem ciência em razão do cargo e que deva permanecer em segredo. II. Solicitar vantagem indevida para revelar informações sigilosas que só tenha acesso por conta de seu cargo a terceiros interessados. III. Exigir vantagem indevida para revelar informações sigilosas que só tenha acesso por conta de seu cargo. IV. Permitir ou facilitar, mediante atribuição, fornecimento e empréstimo de senha ou qualquer outra forma, o acesso de pessoas não autorizadas a sistemas de informações ou banco de dados da Administração pública. Um funcionário público cometerá o crime de violação de sigilo funcional, nas condutas indicadas APENAS em",
+   "alternativas": {
+    "A": "II e III.",
+    "B": "I e III.",
+    "C": "I e IV.",
+    "D": "III e IV.",
+    "E": "II e IV."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_f94e7a711c9d",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 34,
+   "area": "juridicos_institucionais",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Prefeito de uma cidade que tem a posse de veículo público oficial para se locomover por ocasião de sua função, passou a utilizar o veículo para fins particulares. Diante disso, com base na Lei de Improbidade Administrativa (Lei n 8.429/1992), o referido Prefeito",
+   "alternativas": {
+    "A": "cometeu ato de improbidade administrativa estando sujeito a proibição de contratar com o Poder Público, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo de cinco anos.",
+    "B": "cometeu ato de improbidade administrativa estando sujeito a suspensão dos direitos políticos de três a cinco anos.",
+    "C": "não cometeu ato de improbidade administrativa, uma vez que esta conduta é permitida aos agentes públicos.",
+    "D": "cometeu ato de improbidade administrativa estando sujeito a suspensão dos direitos políticos de cinco a oito anos.",
+    "E": "cometeu ato de improbidade administrativa estando sujeito a proibição de contratar com o Poder Público, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo de dez anos."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_51cd1852be7a",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 35,
+   "area": "juridicos_institucionais",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Quanto à definição de agente público, com base de na Lei de Improbidade Administrativa (Lei n 8.429/1992), considere os itens abaixo: I. Agente público pode ser pessoa que esteja transitoriamente trabalhando em repartição pública. II. São agentes públicos as pessoas que embora não recebam remuneração exercem sua função em qualquer organização civil, ainda que essa organização não receba dinheiro público. III. São agentes públicos as pessoas que recebem remuneração e exerçam sua função em qualquer organização civil, ainda que essa organização não receba dinheiro público. IV. São agentes públicos os chefes do Poder Executivo em todos os níveis da federação. Está correto o que se afirma APENAS em",
+   "alternativas": {
+    "A": "I, II e III.",
+    "B": "I e IV.",
+    "C": "II, III e IV.",
+    "D": "I, II e IV.",
+    "E": "I e II."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_69c2100290db",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 36,
+   "area": "juridicos_institucionais",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Mauro praticou ato de improbidade administrativa por ter negado publicidade de atos oficiais (art. 11, IV da Lei de Improbidade Administrativa, Lei n 8.429/1992), e por esta mesma Lei está sujeito às seguintes sanções: I. Suspensão dos direitos políticos de oito a dez anos. II. Suspensão do recebimento de benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo de oito anos. III. Ressarcimento integral do dano, se houver. IV. Perda da função pública. Está correto o que se afirma APENAS em",
+   "alternativas": {
+    "A": "I, II e III.",
+    "B": "II e III.",
+    "C": "III e IV.",
+    "D": "I, III e IV.",
+    "E": "II e IV."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_9d9300e0885d",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 37,
+   "area": "juridicos_institucionais",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "O Ato Normativo DPG n 55 de 2011 dispõe sobre diversas competências e direitos aos usuários dos recursos da Tecnologia da Informação e Comunicação disponibilizados pela Defensoria Pública do Estado de São Paulo, EXCETO:",
+   "alternativas": {
+    "A": "Informar à Coordenadoria de Tecnologia de Informação sobre eventuais necessidades de intervenções técnicas, para reparos ou configurações, visando à boa gestão dos recursos.",
+    "B": "Garantir o uso adequado de recursos de TIC sob sua guarda, observando as regras e procedimentos previamente definidos.",
+    "C": "Zelar pela integridade dos recursos de TIC sob sua responsabilidade, resguardado o auxílio e acesso a orientações pela Coordenadoria de Tecnologia de Informação.",
+    "D": "Zelar para que a senha e o certificado digital, que são de uso coletivo de todos os funcionários de cada setor, não sejam transferidos a funcionários de outros setores.",
+    "E": "Acessar os serviços de e-mail podendo solicitá-los à Coordenadoria de Tecnologia de Informação através do suporte ao usuário."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_1286a6553f6c",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 38,
+   "area": "juridicos_institucionais",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Funcionário da Defensoria Pública do Estado de São Paulo, preocupado com a sua avaliação de desempenho, analisa o Ato Normativo DPG n 23/2009 e descobre que",
+   "alternativas": {
+    "A": "assiduidade e disciplina são critérios da avaliação de desempenho que deverá ser realizada até o dia 31 de dezembro de cada ano.",
+    "B": "capacidade de iniciativa e produtividade são critérios da avaliação de desempenho, desta avaliação não caberá recurso administrativo.",
+    "C": "produtividade e responsabilidade são critérios da avaliação de desempenho, desta avaliação caberá recurso administrativo.",
+    "D": "responsabilidade e organização são critérios da avaliação de desempenho, desta avaliação não caberá recurso administrativo.",
+    "E": "responsabilidade e organização são critérios de avaliação que deverá ser realizada até o dia 31 de dezembro de cada ano."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_14d7eb0a6b43",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 39,
+   "area": "juridicos_institucionais",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Hoje faz dois meses que Fernanda, servidora efetiva de Defensoria Pública do Estado de São Paulo, foi punida pela primeira vez em sua carreira. A pena aplicada foi advertência por escrito por ter descumprido determinado dever funcional. Caso descumpra novamente esse mesmo dever funcional Fernanda estará sujeita, conforme a Deliberação da CSDP n 111 de 2009, à pena de",
+   "alternativas": {
+    "A": "advertência por escrito, que deverá constar no prontuário de Fernanda, mas não poderá ser publicada no Diário Oficial, ainda que seja decisão definitiva.",
+    "B": "suspensão por até noventa dias, que constará no prontuário de Fernanda e será publicada no Diário Oficial se for decisão definitiva.",
+    "C": "censura, que constará no prontuário de Fernanda, mas não poderá ser publicada no Diário Oficial, ainda que seja decisão definitiva.",
+    "D": "suspensão por até noventa dias, que constará do prontuário de Fernanda, mas não poderá ser publicada no Diário Oficial, ainda que seja decisão definitiva.",
+    "E": "censura, que constará no prontuário de Fernanda cuja decisão definitiva será publicada no Diário Oficial."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_45c55b1f9a7e",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 40,
+   "area": "juridicos_institucionais",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Sobre sindicância e processo administrativo, que dispõe a Deliberação CSDP n 111, de 09 de janeiro de 2009, considere as afirmativas abaixo. I. Durante a sindicância ou processo administrativo o Defensor Público-Geral do Estado, por representação do Corregedor-Geral, poderá afastar o sindicado ou indiciado do exercício do cargo, sem prejuízo de seus vencimentos e vantagens, desde que demonstrada a necessidade da medida para a garantia de regular apuração dos fatos. II. Durante a sindicância ou processo administrativo o Defensor Público-Geral do Estado, por representação do Corregedor-Geral, poderá afastar o sindicado ou indiciado do exercício do cargo, com prejuízo de seus vencimentos e vantagens, desde que demonstrada a necessidade da medida para a garantia de regular apuração dos fatos. III. O afastamento do sindicado ou indiciado não excederá 30 dias, podendo, excepcionalmente, ser prorrogado por até 90 dias mediante decisão do Defensor Público-Geral do Estado. Está correto o que se afirma APENAS em",
+   "alternativas": {
+    "A": "III.",
+    "B": "II e III",
+    "C": "II.",
+    "D": "I e III.",
+    "E": "I."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_824b19881370",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 41,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Analisar e promover o desenvolvimento da inteligência no educando é algo inerente à função social atribuída à escola. No entanto, este educando vive imerso em relações com um universo objetivo e subjetivo... Dessa maneira, é importante compreender que o aspecto intelectual é",
+   "alternativas": {
+    "A": "o componente responsável pelo desenvolvimento integral do ser humano, permitindo sua inserção na sociedade e sua distinção dos outros animais.",
+    "B": "um dos elementos constituintes que integra o desenvolvimento humano; a formação integral incorpora também os aspectos físicos, psicológicos e sociais.",
+    "C": "responsável por nossas ações na sociedade, ou seja, é o desenvolvimento intelectual que define a posição social que a pessoa irá ter em sua fase adulta.",
+    "D": "valorizado em todas as etapas da vida do indivíduo porque permite ser aceito em seus grupos sociais.",
+    "E": "constitutivo da natureza humana e é ele que define a essência do homem em todas as fases de sua vida (da infância à velhice)."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_f767a99a59d5",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 42,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Para se elaborar um projeto é necessário",
+   "alternativas": {
+    "A": "considerar criticamente os limites e as possibilidades do contexto de trabalho, definindo os princípios norteadores da ação, determinando o que queremos conseguir, estabelecendo caminhos e etapas para o trabalho e avaliando continuamente o processo e os resultados.",
+    "B": "escolher profissionais de confiança do coordenador do projeto, delimitar o que se quer conseguir na execução das ações planejadas e estabelecer padrões objetivos para os produtos esperados.",
+    "C": "levar em conta os recursos humanos e os recursos materiais já disponíveis, direcionando as ações para garantir maior produtividade e menor custo na execução do projeto.",
+    "D": "prever todas as intercorrências que podem acontecer durante a efetivação do projeto, para assim obter os resultados esperados.",
+    "E": "definir o objetivo de forma clara para que se possa garantir que as estratégias escolhidas viabilizem a contenção de custos e possam apresentar resultados satisfatórios."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_2c2b4b5aeff5",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 43,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "A professora que acredita saber como melhor ensinar, já que domina o método, se limitando a planejar e executar o que planeja, sem buscar explicações para o sucesso de uns e o fracasso de outros, se limitando a aprovar os que revelam ter aprendido o que ela ensinou, e reprovar os que não mostram ter aprendido o ensinado, decididamente nada aprendeu ao ensinar. Baseando-se nesta concepção de ensino aprendizagem, depreende-se que a prática docente crítica",
+   "alternativas": {
+    "A": "proporciona o reconhecimento de quais conteúdos foram assimilados pelos alunos.",
+    "B": "exige uma dinâmica pedagógica de perguntas e respostas.",
+    "C": "possibilita a escolha de um método de ensino que garante o aprendizado dos alunos.",
+    "D": "permite um desempenho mais seguro no processo de ensino.",
+    "E": "envolve um movimento dinâmico entre o fazer e o pensar sobre o fazer."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_dcad4aca386e",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 44,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Na sua origem a avaliação serviu como instrumento de poder e de ameaça (...), a avaliação foi e ainda é, na maioria das vezes, considerada como atividade final de processo e não como uma atividade a ser desenvolvida durante o processo. A avaliação voltada à aprendizagem",
+   "alternativas": {
+    "A": "premia o aluno que aprende o conhecimento ensinado para motivar aqueles que não apresentaram resultados desejados.",
+    "B": "examina o conhecimento aprendido pelo aluno para, dessa forma, prosseguir o processo de aprendizado ou encaminhar o aluno para recuperação paralela.",
+    "C": "verifica as dificuldades que os alunos apresentam, para planejar intervenções que promovam a aquisição dos conhecimentos durante o processo de ensino.",
+    "D": "classifica os alunos de acordo com o seu desempenho nas provas realizadas e estabelece uma meta a ser alcançada pela turma.",
+    "E": "possibilita verificar o conhecimento já aprendido pelo aluno para o professor poder verificar se cumpriu, com sucesso, seu planejamento do curso."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_9e94146b1652",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 45,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Por método entende-se a",
+   "alternativas": {
+    "A": "maneira pela qual se pode alcançar os objetivos comportamentais esperados, visando à aquisição de informações e conhecimentos.",
+    "B": "escolha de um determinado caminho para se alcançar a aprendizagem, adotando-se os procedimentos necessários para a compreensão e reflexão dos conhecimentos aprendidos.",
+    "C": "seleção de estratégias e técnicas para se chegar aos resultados esperados na aprendizagem.",
+    "D": "forma de se obter uma aprendizagem voltada para as mudanças de comportamento dos alunos que apresentam dificuldades cognitivas ou emocionais.",
+    "E": "forma como o professor trabalha para garantir que o planejamento seja cumprido em tempo hábil."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_236279c4b2fd",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 46,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Uma proposta metodológica tem como objetivo",
+   "alternativas": {
+    "A": "prescrever um conjunto de técnicas de aprendizagem a serem aplicadas de maneira sistemática para se atingir os resultados esperados nesse processo.",
+    "B": "determinar os caminhos a serem percorridos na aprendizagem de competências e habilidades voltadas à eficiência de um trabalho.",
+    "C": "a constituição de um espaço de interação e reflexão na elaboração e aprofundamento de conhecimentos, em um permanente movimento que se volta a práticas educativas.",
+    "D": "estabelecer um conjunto de abordagens para um ensino que especifique, com precisão, os produtos esperados.",
+    "E": "definir, no início do processo de aprendizagem, os conteúdos curriculares que deverão ser desenvolvidos para se alcançar um determinado resultado."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_aec452aef238",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 47,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Igualmente importante é que o planejamento do trabalho do professor possa considerar",
+   "alternativas": {
+    "A": "a graduação do ensino, de maneira que se parta do conhecimento fácil para o difícil, e do próximo para o distante.",
+    "B": "as habilidades e competências de cada um dos alunos para que o ensino escolar os prepare para ter sucesso no mercado de trabalho.",
+    "C": "os conhecimentos úteis a um ensino eficiente que interesse aos alunos, visando à sua preparação para a vida adulta.",
+    "D": "o exercício dos sentidos para se obter a necessária memorização funcional dos conteúdos.",
+    "E": "os interesses e as vivências dos alunos para que eles próprios se conheçam e se reconheçam, construindo sua identidade individual e de grupo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Em uma proposta metodológica emancipadora, o mapeamento de quem são os alunos, como vivem, quais suas experiências,\n\né essencial para que os educadores possam identificar seus conhecimentos prévios e, desta forma, estabelecer estratégias de\n\nconfronto entre estes e o conhecimento escolar de forma a problematizá-los e ampliá-los."
+  },
+  {
+   "id": "q_e981a5748c3b",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 48,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "No desenvolvimento de programas e projetos educativos baseados na concepção de educação emancipadora, espera-se que o estudante valorize",
+   "alternativas": {
+    "A": "sua autonomia, suas escolhas, não permitindo se deixar influenciar pela cultura do outro.",
+    "B": "seus valores e se disponha a discuti-los com seus colegas para que estes aprendam diferentes maneiras de se viver melhor.",
+    "C": "sua origem, sua cultura, e não acolha valores e visões de mundo diferentes, garantindo a pedagogia da inclusão.",
+    "D": "e também reexamine sua vivência e seu olhar sobre a realidade, para que compartilhe sua cultura com abertura para romper preconceitos.",
+    "E": "e defenda sua história de vida, sua condição social, mesmo que privilegiada, para que dessa maneira a escola possa se pautar pela luta contra os preconceitos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha",
+   "texto_apoio": "Em uma proposta metodológica emancipadora, o mapeamento de quem são os alunos, como vivem, quais suas experiências,\n\né essencial para que os educadores possam identificar seus conhecimentos prévios e, desta forma, estabelecer estratégias de\n\nconfronto entre estes e o conhecimento escolar de forma a problematizá-los e ampliá-los."
+  },
+  {
+   "id": "q_ca9ddd19ce68",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 49,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Numa concepção de educação tecnicista, o currículo escolar é visto como um",
+   "alternativas": {
+    "A": "local de vivências e aprendizagem de conhecimentos advindos da experiência de vida dos alunos.",
+    "B": "conjunto de conhecimentos científicos direcionados a uma educação voltada à formação integral da personalidade.",
+    "C": "arranjo centrado em disciplinas, conteúdos e áreas de estudo voltados ao desenvolvimento da inteligência e à capacidade reflexiva do aluno.",
+    "D": "instrumento para educar o indivíduo segundo suas potencialidades e aptidões, introduzindo os alunos em uma sequência eficiente de conhecimentos.",
+    "E": "planejamento de atividades que leva em conta os interesses e conhecimentos prévios dos alunos na aprendizagem."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_54b2f2253054",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 50,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Os teóricos críticos entendem o currículo como",
+   "alternativas": {
+    "A": "experiências escolares que se desdobram em torno do conhecimento, em meio a relações sociais, e que contribuem para a construção das identidades dos estudantes.",
+    "B": "organização do ensino por meio de uma grade de conteúdos, na qual de define a quantidade de aulas por disciplinas para cada ano de ensino.",
+    "C": "planos pedagógicos elaborados pelos professores da unidade escolar, em concordância com as determinações da secretaria da educação.",
+    "D": "conjunto de objetivos a serem alcançados no final do ano, por meio de conteúdos a serem ensinados e aprendidos durante o processo de ensino.",
+    "E": "projeto político pedagógico elaborado pelas escolas, com a colaboração dos professores e de especialistas de ensino e aprovado pelos órgãos regionais de educação."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_225b3128cab5",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 51,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Para compreender a escola é preciso recorrer ao sentido amplo da palavra cultura, isto é, o conjunto de costumes, dos modos de viver, de vestir, das maneiras de pensar, das expressões de linguagem, dos valores das várias origens dos alunos. Consequentemente, a escola para ser bem sucedida",
+   "alternativas": {
+    "A": "deve escolher a cultura que mais se aproxima da maioria de seus alunos, visando a um tratamento democrático.",
+    "B": "é obrigada a equilibrar os diferentes valores dessas diferentes culturas para atender igualmente a todos os alunos.",
+    "C": "precisa colocar-se aberta às diversas culturas existentes nos grupos de alunos.",
+    "D": "necessita perceber qual é a melhor cultura para, assim, poder contribuir com um ensino de qualidade.",
+    "E": "exige a definição de qual cultura propicia uma melhor aprendizagem."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_894d390a1cc3",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 52,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "O educador preocupado em reconhecer e respeitar a cultura e as diferenças do outro precisa I. refletir sobre o papel social da escola na formação dos indivíduos. II. pensar seu educando como indivíduo portador de conhecimentos, códigos, valores, tradições, costumes e a cultura de seu contexto. III. dominar o conteúdo e a forma de ensinar os conhecimentos propostos pelo currículo escolar. IV. questionar conteúdos apresentados nos livros didáticos que, muitas vezes, reforçam preconceitos ou situações preconceituosas. V. reconhecer as aptidões de seus diversos educandos para democraticamente escolher os conhecimentos a serem ensinados de acordo com a capacidade de cada um. Está correto o que se afirma APENAS em",
+   "alternativas": {
+    "A": "I, II e V.",
+    "B": "II, III e IV.",
+    "C": "I, II e IV.",
+    "D": "I, III e V.",
+    "E": "III, IV e V."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_30fad84930b6",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 53,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "A partir do estabelecido na Lei de Diretrizes e Bases da Educação Nacional (Lei n 9.394/96 – LDB), a democratização, no âmbito da escola,",
+   "alternativas": {
+    "A": "está subordinada à aprovação do projeto pedagógico pela direção da escola.",
+    "B": "não será alcançada sem que cada escola organize o seu próprio projeto educativo com a participação de todos sujeitos da escola.",
+    "C": "depende da participação dos professores e da equipe gestora da escola.",
+    "D": "ocorre quando o projeto pedagógico da escola está de acordo com as normas e definições estabelecidas pela Secretaria da Educação.",
+    "E": "só será desenvolvida quando os alunos puderem criar sua própria representação por meio dos grêmios estudantis."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_14116090c744",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 54,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "O acesso e a qualidade da educação da escola",
+   "alternativas": {
+    "A": "vêm permitindo a inclusão de todos os alunos na escola, mesmo os com deficiência, do mesmo modo que estimula a participação em olímpiadas e competições visando à preparação para o mercado competitivo.",
+    "B": "estão sendo garantidos, desde 2007, pelos dados de desempenho das escolas indicados pelo Índice de Desenvolvimento da Educação Básica (IDEB), permitindo, assim, a participação e a interferência dos pais no trabalho pedagógico dos professores e na gestão da escola.",
+    "C": "dependem da competência técnica dos professores e do compromisso destes profissionais em relação a um ensino de qualidade, assim como, da eficiência da equipe gestora da escola.",
+    "D": "resultam da participação e da possibilidade de democracia nos mecanismos de gestão educacional e que estes mecanismos sejam igualmente pautados por relações democráticas cotidianas, no interior da escola, e entre a escola e a comunidade.",
+    "E": "dependem do estímulo e responsabilidade dos pais no acompanhamento dos estudos de seus filhos, bem como a realização conjunta das lições de casa de seus filhos, dando retorno aos professores sobre o rendimento escolar."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_8bb8f2e30af2",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 55,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Para que se efetive o direito à educação, não basta apenas investir no acesso à escola. A LDB (Lei n 9.394/1996) estabelece que o ensino deverá ser ministrado com base no princípio da igualdade de condições para o acesso e permanência na escola. Para que isto se efetive, a escola deve se pautar em um ensino que I. considere seus educandos como sujeitos de seu processo de aprendizagem e não meros receptores de conhecimentos. II. promova a participação, estimulando “a voz” de todos educandos. III. reconheça os educandos com capacidade intelectual, promovendo-os a tutores do alunos com déficit cultural. IV. estimule o respeito à diversidade e rejeite qualquer forma de discriminação. V. auxilie o educando na busca de sua autoconstrução e de seu modo de estar na vida mediante aprendizagens bemsucedidas. Está correto o que se afirma APENAS em",
+   "alternativas": {
+    "A": "I, II, III e V.",
+    "B": "II, III, IV e V.",
+    "C": "I, II, III e IV.",
+    "D": "I, II, IV e V.",
+    "E": "I, III, IV e V."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_704691a96bc7",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 56,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "O dever do Estado com a educação será efetivado mediante a garantia de educação básica obrigatória e gratuita dos 4 (quatro) aos 17 (dezessete) anos de idade, assegurada inclusive sua oferta gratuita para todos os que a ela não tiveram acesso na idade própria. Em vista disso, é fundamental reconhecer que educação de jovens e adultos é",
+   "alternativas": {
+    "A": "antes de tudo, um resgate à dívida social que se tem com os excluídos do direito a estudar na idade adequada.",
+    "B": "a recuperação do tempo perdido daqueles que ficaram doentes ou moravam longe de escolas e, por isso, não estudaram na idade própria.",
+    "C": "uma última oportunidade de estudo que os governos oferecem àqueles que deixaram de estudar quando crianças.",
+    "D": "um ensino voltado para as pessoas que deixaram de estudar porque foram à procura de um emprego que não exigia qualificação.",
+    "E": "um programa de estudos que beneficia as pessoas que, mesmo adultas, necessitam da escolarização para manterem, com sucesso, sua inserção na sociedade."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_40091c97a6fc",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 57,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Na questão do analfabetismo no Brasil, para além de um descaso de políticas públicas de educação, há que se considerar a importância do papel da mídia no senso comum, especialmente nos últimos anos, no sentido de associar, aos índices divulgados de analfabetismo, a marginalidade, a criminalidade e a miséria. Em uma escola que ainda tem como perfil um acesso relativamente restrito e uma permanência por vezes precária, estes fatos",
+   "alternativas": {
+    "A": "mostram uma clara preocupação em corrigir as injustiças sociais.",
+    "B": "indicam a necessidade de políticas compensatórias na área da alfabetização.",
+    "C": "demonstram a importância da assistência aos pobres e muito pobres.",
+    "D": "apontam para a exigência de políticas assistencialistas.",
+    "E": "denunciam a desigualdade socioeconômica brasileira e a exclusão do analfabeto."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_a219f57ca843",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 58,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Considerado nocivo e cruel, o trabalho infantil deve ser combatido por toda a sociedade. Legalmente, a Constituição Federal de 1988",
+   "alternativas": {
+    "A": "determina a proibição de qualquer trabalho a menores de dezesseis anos, salvo na condição de aprendiz, a partir de quatorze anos.",
+    "B": "estabelece a proibição do trabalho infanto-juvenil a menores de dezoito anos de idade, em concordância com a Lei n 8.069/90 (ECA).",
+    "C": "permite o trabalho infanto-juvenil a partir dos quatorze anos de idade, com a concordância dos pais e se estes forem necessitados.",
+    "D": "determina o trabalho infantil a partir dos dezesseis anos de idade, se realizado combinado com um curso técnico, em conformidade com o Estatuto da Criança e do Adolescente.",
+    "E": "recomenda o trabalho às crianças de famílias desorganizadas a partir dos quatorze anos de idade, como forma de prevenção de atos infracionais."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_a4b31c38aa01",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 59,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Qual infância existe para os meninos-trabalhadores das olarias, das carvoarias e tantos outros trabalhos desumanos quando estamos vivendo em plena revolução tecnológica? Uma saída importante no enfrentamento desta questão é a escola; a criança que frequenta uma escola",
+   "alternativas": {
+    "A": "permitirá que seus pais reconheçam sua capacidade de estudar e, assim, obter um trabalho mais qualificado.",
+    "B": "será capaz de profissionalizar-se e, consequentemente, conseguir sua inserção no mercado formal de trabalho.",
+    "C": "poderá ter um certificado que irá permitir obter um emprego e, assim, melhor contribuir com a renda familiar.",
+    "D": "irá obter auxílio da equipe pedagógica para aprender a lidar melhor com sua situação de pobreza.",
+    "E": "terá acesso à informação, ao ensino e poderá, portanto, ter a compreensão da sua condição de explorada e lutar contra essa situação."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_0272730baa6c",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 60,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "A escola é um dos grandes agentes formadores e transformadores de mentalidades. O preconceito de gênero, que gera discriminação e violência contra as mulheres, se expressa no ambiente educacional de várias maneiras, como conteúdos discriminatórios e imagens estereotipadas da mulher que são ainda reproduzidos em materiais didáticos e paradidáticos, em diferentes espaços e contextos educacionais. Para a inversão desse quadro, é preciso I. ampliar e melhorar a qualidade do atendimento educacional, incluindo a valorização profissional dessa parcela da população. II. aumentar as taxas de matrícula feminina em todos os níveis e modalidades de ensino. III. definir as profissões tipicamente femininas e as tipicamente masculinas na organização da educação superior. IV. promover ações afirmativas. Está correto o que se afirma APENAS em",
+   "alternativas": {
+    "A": "I e III.",
+    "B": "II e IV.",
+    "C": "III e IV.",
+    "D": "I, II e IV.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_065670fd27dd",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 61,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Em relação aos direitos fundamentais à população infanto-juvenil, a Constituição Federal de 1988 estabeleceu o direito à saúde das crianças e dos adolescentes e o Estatuto da Criança e do Adolescente detalhou como se garante esse direito. Este direito será efetivado por meio de I. atendimento médico prioritário no Sistema Único de Saúde, quando não houver intenção de entregar a criança para adoção. II. atendimento especializado às pessoas com deficiência. III. apoio alimentar à gestante e à nutriz que dele necessitem. IV. fornecimento gratuito de medicamentos, próteses e outros recursos relativos ao tratamento, habilitação ou reabilitação, àqueles que necessitem. V. condições adequadas ao aleitamento materno, inclusive aos filhos de mães submetidas à medida privativa de liberdade. Está correto o que se afirma APENAS em",
+   "alternativas": {
+    "A": "II, III e V.",
+    "B": "II, IV e V.",
+    "C": "I, II, III e IV.",
+    "D": "I, III, IV e V.",
+    "E": "II, III, IV e V."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_e64dddaba349",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 62,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "A presença do preconceito em relação às pessoas com deficiência, muitas vezes existente na escola, só faz aumentar sua situação de desvantagem criada por essa atitude, assim como, acentuar seu sentimento de incapacidade. No entanto, muitas vezes não é uma situação de preconceito somente, mas a falta de convívio com os diferentes. Uma das medidas necessárias para que se minimize esta situação é a concretização das determinações contidas na LDB, como",
+   "alternativas": {
+    "A": "a garantia de professores com especialização adequada para esse atendimento, bem como professores do ensino regular capacitados para a integração desses educandos nas classes comuns.",
+    "B": "o trabalho de aconselhamento, por parte dos orientadores educacionais e/ou psicólogos, aos alunos que apresentarem comportamentos agressivos ou discriminatórios aos alunos com deficiência.",
+    "C": "a realização de palestras e dinâmicas de grupo para a redução de comportamentos indesejáveis junto aos alunos com deficiência.",
+    "D": "a elaboração e execução de proposta pedagógica e organização curricular voltadas especificamente aos alunos com deficiência.",
+    "E": "a redução do número de alunos das classes em que existir pelo menos dois alunos com deficiência ou colocação de professor auxiliar para que o aluno receba a atenção devida."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_772b83587fe3",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 63,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Não temos problema nenhum de racismo aqui. Eu, por exemplo, ao entrar em sala, trato todos os meus alunos como se fossem brancos. Depoimentos como este confirmam",
+   "alternativas": {
+    "A": "o combate ao preconceito e à discriminação racial existente na sociedade.",
+    "B": "a valorização que se tem em relação à diversidade cultural presente na escola.",
+    "C": "a incorporação do multiculturalismo nas práticas educativas dos professores.",
+    "D": "o complexo, variado e conflituoso cenário cultural em que a escola está imersa.",
+    "E": "a sala de aula como um espaço rico pelo convívio de várias culturas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_8014917ccd4f",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 64,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "A docência não é mais uma profissão com função de transmissão de conhecimentos como fora antes. À vista disso, a formação de um professor crítico deve voltar-se ao",
+   "alternativas": {
+    "A": "preparo metodológico de sequências didáticas, visando a uma aula mais eficiente e produtiva.",
+    "B": "estudo dos conhecimentos teóricos que embasam a disciplina que irá ministrar nas suas aulas, para assim obter maior competência em sua prática educativa.",
+    "C": "exercício da reflexão coletiva, que possibilite uma efetiva participação na análise, na compreensão e na proposição do conteúdo e do processo de seu trabalho.",
+    "D": "desenvolvimento de temas geradores escolhidos a partir dos assuntos de maior relevância em sua disciplina.",
+    "E": "aprendizado de técnicas motivacionais que levem o aluno a ter prazer em estudar e apresentar maior rendimento nas aulas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_2abe69fb4ffe",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 65,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Até que chegou o dia em que lhe foi dito: − É preciso ir para a escola. Todos os meninos vão. Para se transformarem em gente. Deixar as coisas de criança. Em cada criança brincante dorme um adulto produtivo. É preciso que o adulto produtivo devore a criança inútil. E assim aconteceu. As ideias do texto acima contrariam o Art.16 do Estatuto da Criança e do Adolescente, o qual prevê que o direito à liberdade, garantido à criança e ao adolescente, compreende, dentre outros aspectos,",
+   "alternativas": {
+    "A": "preparar-se para a vida adulta.",
+    "B": "brincar, praticar esportes e divertir-se.",
+    "C": "não frequentar a escola.",
+    "D": "escolher seus espaços de lazer.",
+    "E": "escolher a escola que quer frequentar."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_6e3d208c55d7",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 66,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Dados do II Congresso Mundial contra a Exploração Sexual de Crianças e Adolescentes, realizado em 2001, indicam que 100 mil crianças e adolescentes são vítimas de exploração sexual no País. Contra esta cruel forma de violência, o Estatuto da Criança e do Adolescente estabelece: I. A criança e o adolescente gozam de todos os direitos fundamentais inerentes à pessoa humana, sem prejuízo da proteção integral de que trata esta Lei (...). II. É dever do poder público assegurar, com absoluta prioridade, um lar substituto às crianças e adolescentes que forem vítimas de exploração sexual, pois os pais perderam o pátrio poder sobre elas. III. O direito ao respeito consiste na inviolabilidade da integridade física, psíquica e moral da criança e do adolescente. IV. É dever de todos velar pela dignidade da criança e do adolescente, pondo-os a salvo de qualquer tratamento desumano, violento, aterrorizante, vexatório ou constrangedor. V. Os casos de suspeita ou confirmação de castigo físico, de tratamento cruel ou degradante e de maus-tratos contra criança ou adolescente serão obrigatoriamente comunicados ao Conselho Tutelar da respectiva localidade, sem prejuízo de outras providências legais. Está correto o que se afirma APENAS em",
+   "alternativas": {
+    "A": "I, II, III e V.",
+    "B": "II, IV e V.",
+    "C": "I, II, III e IV.",
+    "D": "III, IV e V.",
+    "E": "I, III, IV e V."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_e9d2e4807f3d",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 67,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "O Estatuto da Criança e do Adolescente, com referência à violência doméstica, estabelece as seguintes medidas aplicáveis aos pais ou responsáveis: I. Encaminhamento a programa oficial ou comunitário de promoção à família. II. Inclusão em programa oficial ou comunitário de auxílio, orientação e tratamento a alcoólatras e toxicômanos. III. Obrigação de matricular o filho ou pupilo e acompanhar sua frequência e aproveitamento na escola. IV. Afastamento da criança ou do adolescente do convívio familiar, por quatro anos. V. Reclusão, de 2 (dois) a 5 (cinco) anos, e multa. Está correto o que se afirma APENAS em",
+   "alternativas": {
+    "A": "I, II e III.",
+    "B": "II, III e IV.",
+    "C": "I, II e IV.",
+    "D": "III, IV e V.",
+    "E": "I e V."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_5bdee426792c",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 68,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "O ECA prevê que deverão ser obrigatoriamente comunicados ao Conselho Tutelar, da respectiva localidade, os casos de I. suspeita ou confirmação de maus-tratos contra criança ou adolescente. II. ato infracional cometido por parte de crianças e adolescentes. III. comprovação de uso de drogas ilícitas por parte de crianças. Está correto o que se afirma APENAS em",
+   "alternativas": {
+    "A": "III.",
+    "B": "II.",
+    "C": "I.",
+    "D": "I e II.",
+    "E": "II e III."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_c65d6e07e451",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 69,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "No Estatuto da Criança e do Adolescente (Lei n 8.069/90), as crianças e os adolescentes passam a ser sujeitos de direitos. Elas passam a gozar de I. todos os direitos fundamentais inerentes à pessoa humana, sem prejuízo de proteção integral. II. todas as oportunidades no tocante ao desenvolvimento físico, mental, moral, espiritual e social, em condições de liberdade e de dignidade. III. direitos protetivos a partir do momento em que pratica ato delinquente quando em situação de abandono familiar. IV. direitos por responsabilidade da família, da sociedade e do Estado. Está correto o que se afirma APENAS em",
+   "alternativas": {
+    "A": "I e II.",
+    "B": "III e IV.",
+    "C": "I, III e IV.",
+    "D": "I, II e IV.",
+    "E": "II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  },
+  {
+   "id": "q_c029b483c2a5",
+   "prova_id": "dpe-sp-2015-agente-pedagogo-a21-tipo001",
+   "numero": 70,
+   "area": "pedagogia",
+   "subarea": null,
+   "area_origem": "manual",
+   "enunciado": "Em relação às medidas socioeducativas previstas no Estatuto da Criança e do Adolescente, uma vez verificada a prática de ato infracional, a autoridade competente poderá, dentre outras, aplicar ao adolescente as seguintes medidas:",
+   "alternativas": {
+    "A": "internação em instituições correcionais, participação em grupos de trabalho forçado e reparação material.",
+    "B": "prestação de trabalhos sem remuneração, reparação dos danos causados à pessoa lesada e multa proporcional a perdas materiais.",
+    "C": "medidas corretivas por meio de cursos em período integral e aconselhamento psicológico e/ou terapêutico.",
+    "D": "acompanhamento familiar durante a internação, prestação de trabalhos ao Estado e à comunidade e reposição material.",
+    "E": "advertência, obrigação de reparar o dano, prestação de serviços à comunidade e internação em estabelecimento educacional."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "tipo": "multipla_escolha"
+  }
+ ]
+}
