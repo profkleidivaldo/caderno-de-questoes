@@ -461,19 +461,39 @@
         baixar,
         el('span', { class: 'muted', style: 'font-size:13px', text: Math.round(ta.value.length / 1024) + ' KB' })));
   }
-  async function importarArquivo(f) {
-    let dados;
-    try { dados = JSON.parse(await f.text()); } catch (e) { return aviso('Arquivo inválido: não é um JSON legível.'); }
-    if (dados && Array.isArray(dados.questoes)) {
-      const novas = mesclar(banco, dados); reindexar(); await salvarBanco();
-      aviso(novas + ' questões novas adicionadas. Total: ' + banco.questoes.length + '.'); return location.hash === '#banco' ? viewBanco() : undefined;
-    }
-    if (dados && dados.tipo === 'progresso' && Array.isArray(dados.historico)) {
+  // Aceita banco completo, lista de questões, uma questão ou progresso exportado.
+  async function importarTexto(texto) {
+    let d;
+    try { d = JSON.parse(texto.replace(/^\uFEFF/, '')); } catch (e) { aviso('JSON inválido: confira vírgulas e aspas.'); return false; }
+    if (d && d.tipo === 'progresso' && Array.isArray(d.historico)) {
       const chaves = new Set(hist.map((h) => h.q + '|' + h.ts));
-      let n = 0; for (const h of dados.historico) if (h && h.q && h.ts && !chaves.has(h.q + '|' + h.ts)) { hist.push(h); n++; }
-      salvarHist(); reindexar(); aviso(n + ' respostas importadas.'); return viewBanco();
+      let n = 0; for (const h of d.historico) if (h && h.q && h.ts && !chaves.has(h.q + '|' + h.ts)) { hist.push(h); n++; }
+      salvarHist(); reindexar(); aviso(n + ' respostas importadas.'); rota(); return true;
     }
-    aviso('Formato não reconhecido. Use um banco.json gerado pelo ingest.py ou um progresso exportado daqui.');
+    const lista = Array.isArray(d) ? d : d && Array.isArray(d.questoes) ? d.questoes : d && d.enunciado ? [d] : null;
+    if (!lista) { aviso('Formato não reconhecido. Use um banco.json, uma lista de questões ou um progresso exportado.'); return false; }
+    const provas = new Map((Array.isArray(d.provas) ? d.provas : []).map((p) => [p.id, p]));
+    const validas = [];
+    for (const o of lista) {
+      if (!o || typeof o.enunciado !== 'string' || !o.alternativas || typeof o.alternativas !== 'object') continue;
+      const q = Object.assign({}, o);
+      q.alternativas = Object.fromEntries(Object.entries(o.alternativas).map(([k, v]) => [k, String(v)]));
+      q.id = typeof q.id === 'string' ? q.id : window.QCId.idQuestao(q.enunciado, q.alternativas);
+      q.area = q.area || 'nao_classificada';
+      q.prova_id = q.prova_id || 'importadas';
+      if (!validaQ(q)) continue;
+      if (!provas.has(q.prova_id)) provas.set(q.prova_id, banco.provas.find((p) => p.id === q.prova_id)
+        || { id: q.prova_id, titulo: q.prova_id === 'importadas' ? 'Questões importadas' : q.prova_id });
+      validas.push(q);
+    }
+    if (!validas.length) { aviso('Nenhuma questão válida. Cada uma precisa de enunciado, alternativas e gabarito.'); return false; }
+    const usadas = new Set(validas.map((q) => q.prova_id));
+    meta.ignorar_provas = (meta.ignorar_provas || []).filter((x) => !usadas.has(x)); salvarMeta();
+    const novas = mesclar(banco, { areas: d.areas, atualizado_em: new Date().toISOString(), provas: [...provas.values()].filter((p) => usadas.has(p.id)), questoes: validas });
+    reindexar(); await salvarBanco();
+    const ruins = lista.length - validas.length;
+    aviso(novas + ' questões novas. Total: ' + banco.questoes.length + '.' + (ruins ? ' ' + ruins + ' ignoradas por estarem incompletas.' : ''));
+    rota(); return true;
   }
   function viewBanco() {
     const porArea = new Map();
@@ -503,16 +523,15 @@
           el('thead', {}, el('tr', {}, ['Prova', 'Banca', 'Ano', 'Questões'].map((t) => el('th', { text: t })))),
           el('tbody', {}, banco.provas.map((p) => el('tr', {}, el('td', { text: p.titulo || p.id }), el('td', { text: p.banca || '–' }), el('td', { class: 'n', text: p.ano || '–' }), el('td', { class: 'n', text: String(banco.questoes.filter((q) => q.prova_id === p.id).length) }))))))),
       el('section', { class: 'card' },
-        el('h3', { text: 'Atualizar o banco' }),
-        el('p', { class: 'muted', text: 'Escolha um banco.json gerado pelo ingest.py. Questões novas entram; as que já existem são mantidas, junto com o seu histórico.' }),
-        el('input', { type: 'file', id: 'arq-banco', accept: '.json,application/json', 'aria-label': 'Importar banco.json ou progresso', onchange: (e) => { if (e.target.files[0]) importarArquivo(e.target.files[0]); } }),
+        el('h3', { text: 'Cópia do banco' }),
         el('div', { class: 'linha', style: 'margin-top:12px' },
           el('button', { class: 'btn', type: 'button', onclick: () => slotBanco.replaceChildren(caixaExport('Banco em JSON', banco, 'banco.json')) }, 'Exportar banco'),
           temExemplo ? el('button', { class: 'btn', type: 'button', onclick: async () => { meta.ignorar_provas = [...new Set([...(meta.ignorar_provas || []), 'exemplo-2026'])]; salvarMeta(); banco.questoes = banco.questoes.filter((q) => q.prova_id !== 'exemplo-2026'); banco.provas = banco.provas.filter((p) => p.id !== 'exemplo-2026'); reindexar(); await salvarBanco(); aviso('Simulado de exemplo removido.'); if (location.hash === '#banco') viewBanco(); } }, 'Remover simulado de exemplo') : null),
         slotBanco),
       el('section', { class: 'card' },
         el('h3', { text: 'Seu progresso' }),
-        el('p', { class: 'muted', text: 'O histórico fica salvo neste navegador. Exporte para guardar uma cópia ou levar para outro aparelho; importe pelo mesmo campo de arquivo acima.' }),
+        el('p', { class: 'muted', text: 'O histórico fica salvo neste navegador. Exporte para guardar uma cópia ou levar para outro aparelho; importe o arquivo aqui.' }),
+        el('input', { type: 'file', accept: '.json,application/json', 'aria-label': 'Importar progresso', style: 'margin-bottom:12px;max-width:100%', onchange: async (e) => { if (e.target.files[0]) await importarTexto(await e.target.files[0].text()); } }),
         el('div', { class: 'linha' },
           el('button', { class: 'btn', type: 'button', onclick: () => slotProg.replaceChildren(caixaExport('Progresso em JSON', { tipo: 'progresso', versao: 1, historico: hist }, 'progresso.json')) }, 'Exportar progresso ('+ hist.length + ' respostas)'),
           apagar),
@@ -532,8 +551,7 @@
     reindexar(); await salvarBanco();
     return banco.questoes.length - antes;
   }
-  window.QC = { el, aviso, views: {}, rota, getBanco: () => banco, adicionarQuestoes, temQuestao: (id) => idx.has(id) };
-  if ((location.hash || '') === '#adicionar') { /* a aba registra sua view e chama rota() */ }
+  window.QC = { el, aviso, views: {}, rota, getBanco: () => banco, adicionarQuestoes, temQuestao: (id) => idx.has(id), importarTexto };
 
   // ------------------------------------------------------------ início da aplicação
   async function iniciarApp() {

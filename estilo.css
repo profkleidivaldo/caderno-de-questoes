@@ -109,22 +109,8 @@ textarea{width:100%;min-height:120px;font:12px/1.4 var(--f-n)}
 .arquivo input{max-width:100%}
 details.cola{margin-top:12px}
 details.cola summary{cursor:pointer;color:var(--accent);font-weight:500}
-.status{min-height:20px;font-size:14px}.status.erro{color:var(--bad)}
-.avisos-rev{margin:0 0 12px;padding:10px 14px;border-left:3px solid var(--warn);background:color-mix(in srgb,var(--warn) 10%,var(--bg));border-radius:0 8px 8px 0;font-size:14px}
-.rev-item{border:1px solid var(--line);border-radius:10px;margin-bottom:8px;background:var(--bg)}
-.rev-item.com-problema{border-color:var(--warn)}
-.rev-item>summary{display:flex;gap:10px;align-items:center;padding:9px 12px;cursor:pointer;list-style:none}
-.rev-item>summary::-webkit-details-marker{display:none}
-.rev-item .num-q{font:500 13px var(--f-n);min-width:34px}
-.rev-item .trecho{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted);font-size:14px}
-.rev-corpo{padding:4px 14px 14px;display:flex;flex-direction:column;gap:12px;border-top:1px solid var(--line)}
 .alts-edit{display:grid;gap:8px}
 .alt-edit{display:flex;gap:10px;align-items:center}
-.alt-edit input{flex:1}
-.rev-rodape{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:14px}
-.t-bad.pill,.t-ok.pill,.t-warn.pill{--cor:var(--muted)}
-.t-bad.pill{--cor:var(--bad)}.t-ok.pill{--cor:var(--ok)}.t-warn.pill{--cor:var(--warn)}
-.alt-edit input[type=text]{font:16px var(--f-q);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:7px 10px;min-width:0}
-.ia-bloco{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
-progress{width:100%;height:8px;margin-top:12px;accent-color:var(--accent)}
-.campo input[type=password],.campo input[type=number]{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px;width:100%}
+.alt-edit input[type=text]{flex:1;min-width:0;font:16px var(--f-q);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:7px 10px}
+.modelo{overflow-x:auto;background:var(--bg);border-radius:8px;padding:10px;font:12px/1.4 var(--f-n)}
+.topo{padding-top:env(safe-area-inset-top,0px)}

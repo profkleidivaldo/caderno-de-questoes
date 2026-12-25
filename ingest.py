@@ -365,7 +365,6 @@ def inferir_meta(nome):
 
 
 # --------------------------------------------------------------------------- leitura com IA (Groq)
-# Mantenha o prompt e a lógica de trechos em sincronia com ia.js (versão do navegador).
 GROQ_BASE = "https://api.groq.com/openai/v1"
 MODELO_PADRAO = "openai/gpt-oss-20b"
 TAM_TRECHO = 5000
